@@ -1,0 +1,197 @@
+{
+  "source_commit": "93036c481917a89126a133702c5a3ee1c3c28e2b",
+  "all": {
+    "plate": {
+      "rmse": 7.095051962558469,
+      "peak": 36.78244199029656,
+      "peak_gt_voxel": 60,
+      "wins_vs_plate": 0
+    },
+    "kernel": {
+      "rmse": 3.727564879411715,
+      "peak": 25.214223124144056,
+      "peak_gt_voxel": 21,
+      "wins_vs_plate": 104
+    }
+  },
+  "families": {
+    "PHerc0268": {
+      "plate": {
+        "rmse": 6.926053105417037,
+        "peak": 36.78244199029656,
+        "peak_gt_voxel": 31,
+        "wins_vs_plate": 0
+      },
+      "kernel": {
+        "rmse": 3.451761325910157,
+        "peak": 17.73006870624378,
+        "peak_gt_voxel": 12,
+        "wins_vs_plate": 48
+      }
+    },
+    "PHerc0211": {
+      "plate": {
+        "rmse": 7.260117980016068,
+        "peak": 32.94244053821353,
+        "peak_gt_voxel": 29,
+        "wins_vs_plate": 0
+      },
+      "kernel": {
+        "rmse": 3.9843222271044176,
+        "peak": 25.214223124144056,
+        "peak_gt_voxel": 9,
+        "wins_vs_plate": 56
+      }
+    }
+  },
+  "masks": {
+    "0": {
+      "plate": {
+        "rmse": 5.813010267961715,
+        "peak": 30.550168934456455,
+        "peak_gt_voxel": 17,
+        "wins_vs_plate": 0
+      },
+      "kernel": {
+        "rmse": 3.22765743961594,
+        "peak": 17.73006870624378,
+        "peak_gt_voxel": 7,
+        "wins_vs_plate": 34
+      }
+    },
+    "1": {
+      "plate": {
+        "rmse": 8.051538797587664,
+        "peak": 32.94244053821353,
+        "peak_gt_voxel": 26,
+        "wins_vs_plate": 0
+      },
+      "kernel": {
+        "rmse": 4.5281262501240285,
+        "peak": 25.214223124144056,
+        "peak_gt_voxel": 10,
+        "wins_vs_plate": 36
+      }
+    },
+    "2": {
+      "plate": {
+        "rmse": 7.156439807068846,
+        "peak": 36.78244199029656,
+        "peak_gt_voxel": 17,
+        "wins_vs_plate": 0
+      },
+      "kernel": {
+        "rmse": 2.9113519653614133,
+        "peak": 14.485482976812795,
+        "peak_gt_voxel": 4,
+        "wins_vs_plate": 34
+      }
+    }
+  },
+  "seconds": {
+    "plate": 0.04045413301355438,
+    "kernel": 2.469960533970152
+  },
+  "actual_gaps": [
+    {
+      "name": "PHerc0191_z00000_s2_00026",
+      "component": 3,
+      "origin_yx": [
+        7,
+        26
+      ],
+      "size": 20,
+      "mask_sha": "070519d82300b0b0cb42cb43f8b36a59c9519c1d84ded993a1aedf48c7325477",
+      "source_grid_sha": "b527b91b76347f001c2a3a2adfb78758ad25d4b131529432b1a8d1f30973c6af",
+      "output_sha": "e5d83bf0572a36ec2f1defd3366390c07a63eca36b87901095ef1070845f6424",
+      "max_observed_z": 3011.0625,
+      "plate": {
+        "observed_edge_median": 19.810971930429673,
+        "new_edge_min": 19.415035355445113,
+        "new_edge_max": 22.493773186860636,
+        "new_edge_max_over_median": 1.1354199716123052,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 64
+      },
+      "kernel": {
+        "observed_edge_median": 19.810971930429673,
+        "new_edge_min": 18.72236112556598,
+        "new_edge_max": 24.61724220712891,
+        "new_edge_max_over_median": 1.2426064856170334,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 64
+      }
+    },
+    {
+      "name": "PHerc0191_z03072_s2_00164",
+      "component": 5,
+      "origin_yx": [
+        17,
+        25
+      ],
+      "size": 22,
+      "mask_sha": "bd596490448c8a297a8d4c17e3d764b4e3795a9445eeeb5b7f0689b49380b1fc",
+      "source_grid_sha": "2b6be55be754f8f949f3803ae111841ba470d1cef0ba012fd4439416cab89b2d",
+      "output_sha": "1f24f23dec9372db569dac7e8f2b18b481b9fad7d8174eb282419983335b433e",
+      "max_observed_z": 5005.25,
+      "plate": {
+        "observed_edge_median": 19.78112359770338,
+        "new_edge_min": 19.128938767988014,
+        "new_edge_max": 20.47278212224925,
+        "new_edge_max_over_median": 1.0349655832809301,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 63
+      },
+      "kernel": {
+        "observed_edge_median": 19.78112359770338,
+        "new_edge_min": 19.16193444947184,
+        "new_edge_max": 20.413806993978273,
+        "new_edge_max_over_median": 1.0319841991356016,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 63
+      }
+    },
+    {
+      "name": "PHerc0191_z03072_s4_00096",
+      "component": 4,
+      "origin_yx": [
+        4,
+        20
+      ],
+      "size": 14,
+      "mask_sha": "e5ecc2d766c49f4a929bcc23b313633686d17a91878f06a997370c2594b82623",
+      "source_grid_sha": "a2ae22b5b550f5899740ca7483d5352cc50704cbb84dd757b8e88f0ac14d4a53",
+      "output_sha": "a1dcb6bf1142e7e8bd492a756540a6572253a3ca5bf42ec2710a0cacb4742c91",
+      "max_observed_z": 6070.375,
+      "plate": {
+        "observed_edge_median": 19.765272182642818,
+        "new_edge_min": 19.44234303951243,
+        "new_edge_max": 20.87920632641853,
+        "new_edge_max_over_median": 1.0563581484475548,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 43
+      },
+      "kernel": {
+        "observed_edge_median": 19.765272182642818,
+        "new_edge_min": 19.451410009629257,
+        "new_edge_max": 20.858870455179822,
+        "new_edge_max_over_median": 1.0553292796796072,
+        "observed_tri_nonpositive": 0,
+        "new_tri_nonpositive": 0,
+        "new_triangles": 43
+      }
+    }
+  ],
+  "num_hidden": 2240,
+  "n": 120,
+  "replay": {
+    "exact_except_wall_seconds": true,
+    "comparison": "all 120 paired numeric rows, aggregate values, actual masked-input and repaired-output hashes, and geometry diagnostics; repeated native CPU runs"
+  },
+  "source_data": "SheetVote patches-v1, CC BY-NC 4.0. No source geometry or derived XYZ arrays included."
+}
