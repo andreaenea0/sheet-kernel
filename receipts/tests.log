@@ -1,0 +1,11 @@
+test_affine (test_repair.RepairTests.test_affine) ... ok
+test_bad_shape (test_repair.RepairTests.test_bad_shape) ... ok
+test_nan (test_repair.RepairTests.test_nan) ... ok
+test_no_mutation_and_exact_core (test_repair.RepairTests.test_no_mutation_and_exact_core) ... ok
+test_noncenter (test_repair.RepairTests.test_noncenter) ... ok
+test_partial_missing (test_repair.RepairTests.test_partial_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.165s
+
+OK
