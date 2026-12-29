@@ -1,0 +1,4116 @@
+{
+  "weights": "3a5d0f5cf0d76a4cc027fdd37b733f796ec16704598889581123af9b2ed97a55",
+  "release_weights": true,
+  "plateplus_sha256": "03256ca83e4b632d7bd032245f40b20b899366f5269fb1c95251cee0a69fe7aa",
+  "predictions": {
+    "dev": {
+      "sha256": {
+        "biharmonic": "30c5909feaa742675330ed98cbc61bd8c4aaadd855ff34463fd5f548d019fe9c",
+        "kernel": "3eff305eee4bcc32b35d57c1cab78f5c36e322a3928d7048f8d90f37d1896cfe",
+        "rim": "0e403e2d0d8fb93a0302bc20b951ecbd2b9942329500a31fe62192b33693588f"
+      },
+      "matches_original_rim": true,
+      "refused": []
+    },
+    "first": {
+      "sha256": {
+        "biharmonic": "7d164fbdcdb1f800003760af04ab98394ec6a4751cdd9c566afac0110b756e2f",
+        "kernel": "feb654dac91b6e6078c221f77a8b337f4ed824aa468fa0426097ccf673a087e5",
+        "rim": "e89ed7613b1bb9b3aa921f4b40d1b823d5561cc30f6512c54cf474736e3c7b77"
+      },
+      "matches_original_rim": true,
+      "refused": []
+    },
+    "last": {
+      "sha256": {
+        "biharmonic": "a2544b2d13ec522e14d00664d5faf33b8cfe2a8f51452ded68d65c2fb53be7cb",
+        "kernel": "3c56da98156551406e3ffff81a91eb29d70284f05ba4eb6560944de541c94d41",
+        "rim": "a1c8b9ea2139845ffa6d4d233b4a01c82aef1b879ff973b9c5960f727a7dc4af"
+      },
+      "matches_original_rim": true,
+      "refused": []
+    },
+    "fresh": {
+      "sha256": {
+        "biharmonic": "e235866d28be679946fd4d30246ee170a694797bbf4295de48a7bfb8c70d8d25",
+        "kernel": "b0c51162df696a6e75c7c5048280cb39a38574790591e6eacff4466d1093a1f2",
+        "rim": "08581c42d2ca3b99a8f54095890ba3493712fcb3c583658e09c59ce81c3de175"
+      },
+      "matches_original_rim": true,
+      "refused": [
+        {
+          "index": 111,
+          "scroll": "PHerc0125",
+          "pitch": [
+            2.8117937252908574,
+            1.946724529258308
+          ]
+        }
+      ]
+    }
+  },
+  "units": "\u00b5m for distances, \u00b5m\u00b2 for SSE, degrees for angles, voxels for pitch",
+  "over": "Holes with peak error strictly above one native voxel",
+  "median": "Per-hole RMSE median. p95 and p99 are quantiles of per-hole peaks",
+  "macro": "Equal-papyrus mean RMSE in [comparator, RIM] order",
+  "regular": "Norm of the mean visible column displacement at least 1.2 voxels",
+  "supported": "Median visible row and column spacings both in [1.4, 2.8] voxels",
+  "fallback": "Only the benchmark assigns biharmonic at the one refusal. The supported subset excludes it.",
+  "uncertainty": "Descriptive paired bootstrap with 20,000 whole-papyrus resamples per panel, seed 20261229",
+  "holdout": {
+    "all": {
+      "holes": 300,
+      "points": 4940,
+      "scores": {
+        "biharmonic": {
+          "rmse": 2.5140271141473596,
+          "sse": 31222.44171350042,
+          "peak": 30.372702238891236,
+          "over": 11,
+          "median": 1.1416955912847868,
+          "p95": 7.304317255853812,
+          "p99": 20.78797503521572,
+          "rim_wins": 212,
+          "rim_losses": 88,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "kernel": {
+          "rmse": 2.134111879401581,
+          "sse": 22498.901558186568,
+          "peak": 27.20231035977872,
+          "over": 11,
+          "median": 1.0183975320931011,
+          "p95": 8.041372437197486,
+          "p99": 19.066137695000805,
+          "rim_wins": 183,
+          "rim_losses": 117,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "rim": {
+          "rmse": 2.035894308157524,
+          "sse": 20475.63623190172,
+          "peak": 25.02100224167883,
+          "over": 10,
+          "median": 0.9820261844265213,
+          "p95": 6.69106483521534,
+          "p99": 18.758797848921272
+        },
+        "plateplus": {
+          "rmse": 2.252195282376695,
+          "sse": 25057.574934401608,
+          "peak": 25.978830317741306,
+          "over": 13,
+          "median": 1.0520750294977286,
+          "p95": 7.898242839571156,
+          "p99": 19.26865204441575,
+          "rim_wins": 194,
+          "rim_losses": 106,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 3
+        }
+      }
+    },
+    "supported": {
+      "holes": 300,
+      "points": 4940,
+      "scores": {
+        "biharmonic": {
+          "rmse": 2.5140271141473596,
+          "sse": 31222.44171350042,
+          "peak": 30.372702238891236,
+          "over": 11,
+          "median": 1.1416955912847868,
+          "p95": 7.304317255853812,
+          "p99": 20.78797503521572,
+          "rim_wins": 212,
+          "rim_losses": 88,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "kernel": {
+          "rmse": 2.134111879401581,
+          "sse": 22498.901558186568,
+          "peak": 27.20231035977872,
+          "over": 11,
+          "median": 1.0183975320931011,
+          "p95": 8.041372437197486,
+          "p99": 19.066137695000805,
+          "rim_wins": 183,
+          "rim_losses": 117,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "rim": {
+          "rmse": 2.035894308157524,
+          "sse": 20475.63623190172,
+          "peak": 25.02100224167883,
+          "over": 10,
+          "median": 0.9820261844265213,
+          "p95": 6.69106483521534,
+          "p99": 18.758797848921272
+        },
+        "plateplus": {
+          "rmse": 2.252195282376695,
+          "sse": 25057.574934401608,
+          "peak": 25.978830317741306,
+          "over": 13,
+          "median": 1.0520750294977286,
+          "p95": 7.898242839571156,
+          "p99": 19.26865204441575,
+          "rim_wins": 194,
+          "rim_losses": 106,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 3
+        }
+      }
+    },
+    "families": {
+      "PHerc0009B": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.2458988303416763,
+            "sse": 10746.57640114973,
+            "peak": 26.420270190529,
+            "over": 3,
+            "median": 1.3237730435526696,
+            "p95": 8.648742775307014,
+            "p99": 23.07453718809116,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.787414575525415,
+            "sse": 7925.073616168559,
+            "peak": 27.20231035977872,
+            "over": 3,
+            "median": 1.1783093402176907,
+            "p95": 8.511289474852875,
+            "p99": 21.896130693809106,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 2.6978637338857756,
+            "sse": 7424.03810114842,
+            "peak": 25.02100224167883,
+            "over": 3,
+            "median": 1.108360125194738,
+            "p95": 7.23324360669513,
+            "p99": 21.32209917598069
+          },
+          "plateplus": {
+            "rmse": 2.8474663115700936,
+            "sse": 8270.225683437126,
+            "peak": 23.63679462587916,
+            "over": 4,
+            "median": 1.2415628880833278,
+            "p95": 9.142809180491511,
+            "p99": 19.71796244390445,
+            "rim_wins": 42,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "PHerc0306B": {
+        "holes": 60,
+        "points": 940,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.4053897251249505,
+            "sse": 1856.613062717577,
+            "peak": 9.202048652629466,
+            "over": 1,
+            "median": 1.0113848488959916,
+            "p95": 5.061290675393626,
+            "p99": 6.962631693881441,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 1.3821445015436689,
+            "sse": 1795.7040177585532,
+            "peak": 8.738045230099782,
+            "over": 1,
+            "median": 1.0192942861932668,
+            "p95": 4.684841806528116,
+            "p99": 7.426228037749465,
+            "rim_wins": 42,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 1.295572369867037,
+            "sse": 1577.7972996291167,
+            "peak": 8.00817354027455,
+            "over": 0,
+            "median": 0.8680984528666613,
+            "p95": 5.095152592655323,
+            "p99": 6.737575741916578
+          },
+          "plateplus": {
+            "rmse": 1.4074480195952903,
+            "sse": 1862.0553321909426,
+            "peak": 10.212245251042413,
+            "over": 1,
+            "median": 1.0338081528510175,
+            "p95": 5.364831469631756,
+            "p99": 7.8712015011258085,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "PHerc0800": {
+        "holes": 60,
+        "points": 1004,
+        "scores": {
+          "biharmonic": {
+            "rmse": 0.8606656314194008,
+            "sse": 743.7083104229821,
+            "peak": 4.71068418806117,
+            "over": 0,
+            "median": 0.3713938795858098,
+            "p95": 3.6896129963529125,
+            "p99": 4.282789931418563,
+            "rim_wins": 37,
+            "rim_losses": 23,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 0.686864961040094,
+            "sse": 473.67060860342826,
+            "peak": 4.797244400383357,
+            "over": 0,
+            "median": 0.15968696791161874,
+            "p95": 2.723521233056048,
+            "p99": 4.4946444022437495,
+            "rim_wins": 18,
+            "rim_losses": 42,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 0.7376486159281865,
+            "sse": 546.3019825030923,
+            "peak": 4.4067490975765775,
+            "over": 0,
+            "median": 0.3277888370781481,
+            "p95": 3.2453789289898394,
+            "p99": 4.092660820068454
+          },
+          "plateplus": {
+            "rmse": 0.8282545911244084,
+            "sse": 688.7496903895355,
+            "peak": 4.194773003334428,
+            "over": 0,
+            "median": 0.3856626029261107,
+            "p95": 3.611360160575308,
+            "p99": 4.038050585242795,
+            "rim_wins": 38,
+            "rim_losses": 22,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc0814": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.149981856324863,
+            "sse": 10120.833409079347,
+            "peak": 30.372702238891236,
+            "over": 3,
+            "median": 1.1378753030825641,
+            "p95": 9.431419642419415,
+            "p99": 23.788615562902322,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.570196568895621,
+            "sse": 6738.028610818078,
+            "peak": 21.9602953298924,
+            "over": 3,
+            "median": 1.0605579419637974,
+            "p95": 8.207891839746875,
+            "p99": 20.239909995002026,
+            "rim_wins": 35,
+            "rim_losses": 25,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 2.4460671078069236,
+            "sse": 6102.909181812827,
+            "peak": 20.863630365926397,
+            "over": 3,
+            "median": 1.0183460062826746,
+            "p95": 7.197490242702361,
+            "p99": 17.730270541102044
+          },
+          "plateplus": {
+            "rmse": 2.7861861098746594,
+            "sse": 7918.089699635658,
+            "peak": 25.978830317741306,
+            "over": 4,
+            "median": 1.0343486923143257,
+            "p95": 11.355652747921722,
+            "p99": 22.006695976774914,
+            "rim_wins": 35,
+            "rim_losses": 25,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "PHerc0841": {
+        "holes": 60,
+        "points": 956,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.848090920852465,
+            "sse": 7754.710530130782,
+            "peak": 24.593411000465817,
+            "over": 4,
+            "median": 1.4247873405606957,
+            "p95": 11.60155406567748,
+            "p99": 21.975706560405346,
+            "rim_wins": 48,
+            "rim_losses": 12,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.4130105644485096,
+            "sse": 5566.424704837948,
+            "peak": 21.219359220643113,
+            "over": 4,
+            "median": 1.1960409021598082,
+            "p95": 14.130788975954475,
+            "p99": 17.489946871594046,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 2.2464732161517764,
+            "sse": 4824.589666808265,
+            "peak": 19.46395873560795,
+            "over": 4,
+            "median": 1.0799285386596162,
+            "p95": 10.408067637763638,
+            "p99": 16.48609116512512
+          },
+          "plateplus": {
+            "rmse": 2.570848509609268,
+            "sse": 6318.454528748345,
+            "peak": 21.471680537171288,
+            "over": 4,
+            "median": 1.2297833962494937,
+            "p95": 15.446367643084912,
+            "p99": 19.373794770898556,
+            "rim_wins": 39,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      }
+    },
+    "shapes": {
+      "3x3": {
+        "holes": 160,
+        "points": 1440,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.137083265630889,
+            "sse": 6576.659833305002,
+            "peak": 20.15662381392267,
+            "over": 4,
+            "median": 1.062289437404781,
+            "p95": 7.304317255853802,
+            "p99": 17.884466572454684,
+            "rim_wins": 110,
+            "rim_losses": 50,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 1.7971889814930049,
+            "sse": 4651.039058687805,
+            "peak": 19.0443879826206,
+            "over": 4,
+            "median": 0.9470696201521891,
+            "p95": 6.593149003974626,
+            "p99": 14.432653325501166,
+            "rim_wins": 98,
+            "rim_losses": 62,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 1.7016116881260088,
+            "sse": 4169.494565520546,
+            "peak": 15.552851001817354,
+            "over": 4,
+            "median": 0.9039362133005857,
+            "p95": 6.691064835215333,
+            "p99": 14.338226179631093
+          },
+          "plateplus": {
+            "rmse": 1.9617714095209322,
+            "sse": 5541.9077710277925,
+            "peak": 19.246399231357632,
+            "over": 6,
+            "median": 1.0086219703899493,
+            "p95": 7.898242839571144,
+            "p99": 16.44024050377159,
+            "rim_wins": 103,
+            "rim_losses": 57,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          }
+        }
+      },
+      "5x5": {
+        "holes": 140,
+        "points": 3500,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.653611118037102,
+            "sse": 24645.781880195416,
+            "peak": 30.372702238891236,
+            "over": 7,
+            "median": 1.255134018256813,
+            "p95": 5.814403010044103,
+            "p99": 25.70779510640433,
+            "rim_wins": 102,
+            "rim_losses": 38,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 2.2581827396318204,
+            "sse": 17847.862499498762,
+            "peak": 27.20231035977872,
+            "over": 7,
+            "median": 1.0478671392019905,
+            "p95": 8.074020641741596,
+            "p99": 21.671330247285166,
+            "rim_wins": 85,
+            "rim_losses": 55,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 2.1584479653135142,
+            "sse": 16306.141666381174,
+            "peak": 25.02100224167883,
+            "over": 6,
+            "median": 1.0387917494826318,
+            "p95": 6.464527923708134,
+            "p99": 20.31775843010218
+          },
+          "plateplus": {
+            "rmse": 2.361335406887613,
+            "sse": 19515.66716337381,
+            "peak": 25.978830317741306,
+            "over": 7,
+            "median": 1.119372792528658,
+            "p95": 6.381483500280738,
+            "p99": 22.792400131283056,
+            "rim_wins": 91,
+            "rim_losses": 49,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      }
+    },
+    "primary": "plateplus",
+    "regular": {
+      "holes": 293,
+      "points": 4813,
+      "scores": {
+        "biharmonic": {
+          "rmse": 1.4535870420764816,
+          "sse": 10169.461285440348,
+          "peak": 15.890366662789502,
+          "over": 4,
+          "median": 1.128031950783806,
+          "p95": 5.0690158274034065,
+          "p99": 9.395967012418131,
+          "rim_wins": 205,
+          "rim_losses": 88,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "kernel": {
+          "rmse": 1.352772930824336,
+          "sse": 8807.76402121193,
+          "peak": 14.89832134089897,
+          "over": 4,
+          "median": 0.9988559896358222,
+          "p95": 5.060168306525235,
+          "p99": 9.225128660556502,
+          "rim_wins": 177,
+          "rim_losses": 116,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 1
+        },
+        "rim": {
+          "rmse": 1.25094804452857,
+          "sse": 7531.7241716587205,
+          "peak": 14.416725565298101,
+          "over": 3,
+          "median": 0.9634074627288077,
+          "p95": 4.893469055187817,
+          "p99": 8.941149737137085
+        },
+        "plateplus": {
+          "rmse": 1.3760766557473667,
+          "sse": 9113.83405047812,
+          "peak": 16.047044761580057,
+          "over": 6,
+          "median": 1.0420183467819337,
+          "p95": 5.077008097207152,
+          "p99": 11.413169249000646,
+          "rim_wins": 187,
+          "rim_losses": 106,
+          "ties": 0,
+          "new_over_voxel": 0,
+          "fixed_over_voxel": 3
+        }
+      }
+    },
+    "bands": {
+      "0": {
+        "holes": 100,
+        "points": 1684,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.2081454938322869,
+            "sse": 2457.992559706067,
+            "peak": 4.920347419667809,
+            "over": 0,
+            "median": 0.9734450695436057,
+            "p95": 4.234107990208551,
+            "p99": 4.546213457269772,
+            "rim_wins": 75,
+            "rim_losses": 25,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 0.9790439605734683,
+            "sse": 1614.159597222385,
+            "peak": 4.664765080257544,
+            "over": 0,
+            "median": 0.8539664296247,
+            "p95": 3.4423630546307105,
+            "p99": 4.296805444291723,
+            "rim_wins": 57,
+            "rim_losses": 43,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 0.9364630211550129,
+            "sse": 1476.8056751444637,
+            "peak": 4.775494749596308,
+            "over": 0,
+            "median": 0.819241791225821,
+            "p95": 3.1561906264418047,
+            "p99": 4.091134591989836
+          },
+          "plateplus": {
+            "rmse": 1.0580608790686414,
+            "sse": 1885.2259153053124,
+            "peak": 4.890005839631076,
+            "over": 0,
+            "median": 0.9565485369391102,
+            "p95": 3.3615474606838673,
+            "p99": 4.783938394341743,
+            "rim_wins": 72,
+            "rim_losses": 28,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "1": {
+        "holes": 100,
+        "points": 1604,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.2479294502488423,
+            "sse": 2497.9539721285983,
+            "peak": 5.636105870960726,
+            "over": 0,
+            "median": 1.0270066404735037,
+            "p95": 4.196647267390871,
+            "p99": 4.873314559285497,
+            "rim_wins": 69,
+            "rim_losses": 31,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 1.1604302480071242,
+            "sse": 2159.9437702257605,
+            "peak": 5.686100148142058,
+            "over": 0,
+            "median": 0.9895687969105307,
+            "p95": 3.9171496427752523,
+            "p99": 4.806132957860949,
+            "rim_wins": 70,
+            "rim_losses": 30,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 1.052996428593965,
+            "sse": 1778.5175717251593,
+            "peak": 5.363178953702997,
+            "over": 0,
+            "median": 0.9027934488395211,
+            "p95": 3.8316819116487126,
+            "p99": 4.206758429808057
+          },
+          "plateplus": {
+            "rmse": 1.1078358165366968,
+            "sse": 1968.5895150280537,
+            "peak": 4.849528424349921,
+            "over": 0,
+            "median": 0.9523947074669967,
+            "p95": 3.7013242310501435,
+            "p99": 4.4332806502092845,
+            "rim_wins": 56,
+            "rim_losses": 44,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "2": {
+        "holes": 100,
+        "points": 1652,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.987457270651289,
+            "sse": 26266.495181665752,
+            "peak": 30.372702238891236,
+            "over": 11,
+            "median": 1.4253936125095656,
+            "p95": 19.26040282240648,
+            "p99": 26.459794511012642,
+            "rim_wins": 68,
+            "rim_losses": 32,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 3.3666932741403546,
+            "sse": 18724.79819073842,
+            "peak": 27.20231035977872,
+            "over": 11,
+            "median": 1.2766066603569475,
+            "p95": 15.06384454896417,
+            "p99": 22.01271548019129,
+            "rim_wins": 56,
+            "rim_losses": 44,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 3.2286093402285756,
+            "sse": 17220.3129850321,
+            "peak": 25.02100224167883,
+            "over": 10,
+            "median": 1.3115717227831594,
+            "p95": 14.47353183712406,
+            "p99": 20.905204084683945
+          },
+          "plateplus": {
+            "rmse": 3.582625505259682,
+            "sse": 21203.75950406824,
+            "peak": 25.978830317741306,
+            "over": 13,
+            "median": 1.3506366126484082,
+            "p95": 17.04076797027497,
+            "p99": 23.660214982797793,
+            "rim_wins": 66,
+            "rim_losses": 34,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          }
+        }
+      }
+    },
+    "decisions": {
+      "biharmonic": {
+        "macro": [
+          2.302005392812671,
+          1.88472500872794
+        ],
+        "families_won": 5,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": true,
+        "percent_reduction": 19.018601800243353,
+        "paired_papyrus_percentile95_pct": [
+          14.447134337323819,
+          21.653222754746103
+        ],
+        "delete_one_papyrus_pct": [
+          17.47000659587272,
+          20.16180413911799
+        ]
+      },
+      "kernel": {
+        "macro": [
+          1.9679262342906614,
+          1.88472500872794
+        ],
+        "families_won": 4,
+        "tests": {
+          "five_percent": false,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": false,
+        "percent_reduction": 4.60226908401814,
+        "paired_papyrus_percentile95_pct": [
+          2.8965070562310347,
+          6.2985666580486654
+        ],
+        "delete_one_papyrus_pct": [
+          3.8583776308664497,
+          5.366472791583298
+        ]
+      },
+      "plateplus": {
+        "macro": [
+          2.088040708354744,
+          1.88472500872794
+        ],
+        "families_won": 5,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": true,
+        "percent_reduction": 9.604006185063717,
+        "paired_papyrus_percentile95_pct": [
+          5.890174299718732,
+          12.363001914039163
+        ],
+        "delete_one_papyrus_pct": [
+          8.426312680121706,
+          11.825951131596835
+        ]
+      }
+    }
+  },
+  "crossfit": {
+    "all": {
+      "holes": 900,
+      "points": 14996,
+      "scores": {
+        "biharmonic": {
+          "rmse": 3.282001216296921,
+          "sse": 161529.89362868195,
+          "peak": 41.1807343454552,
+          "over": 78,
+          "median": 1.4736128516386326,
+          "p95": 13.710892065683023,
+          "p99": 27.123376147645534,
+          "rim_wins": 675,
+          "rim_losses": 225,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 15
+        },
+        "kernel": {
+          "rmse": 3.0743861815449574,
+          "sse": 141739.94849754567,
+          "peak": 39.124337056576934,
+          "over": 77,
+          "median": 1.2511619658887716,
+          "p95": 13.714145584989636,
+          "p99": 25.101478858960473,
+          "rim_wins": 599,
+          "rim_losses": 301,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 14
+        },
+        "rim": {
+          "rmse": 2.818997820101447,
+          "sse": 119169.44365121171,
+          "peak": 36.57724859207916,
+          "over": 64,
+          "median": 1.1703768681050604,
+          "p95": 12.339469478592697,
+          "p99": 22.420689749724918
+        },
+        "plateplus": {
+          "rmse": 3.1046118746964626,
+          "sse": 144540.6689280242,
+          "peak": 39.966924842175985,
+          "over": 76,
+          "median": 1.3398666630969722,
+          "p95": 13.942446718013244,
+          "p99": 24.94606776079033,
+          "rim_wins": 633,
+          "rim_losses": 267,
+          "ties": 0,
+          "new_over_voxel": 2,
+          "fixed_over_voxel": 14
+        }
+      }
+    },
+    "supported": {
+      "holes": 900,
+      "points": 14996,
+      "scores": {
+        "biharmonic": {
+          "rmse": 3.282001216296921,
+          "sse": 161529.89362868195,
+          "peak": 41.1807343454552,
+          "over": 78,
+          "median": 1.4736128516386326,
+          "p95": 13.710892065683023,
+          "p99": 27.123376147645534,
+          "rim_wins": 675,
+          "rim_losses": 225,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 15
+        },
+        "kernel": {
+          "rmse": 3.0743861815449574,
+          "sse": 141739.94849754567,
+          "peak": 39.124337056576934,
+          "over": 77,
+          "median": 1.2511619658887716,
+          "p95": 13.714145584989636,
+          "p99": 25.101478858960473,
+          "rim_wins": 599,
+          "rim_losses": 301,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 14
+        },
+        "rim": {
+          "rmse": 2.818997820101447,
+          "sse": 119169.44365121171,
+          "peak": 36.57724859207916,
+          "over": 64,
+          "median": 1.1703768681050604,
+          "p95": 12.339469478592697,
+          "p99": 22.420689749724918
+        },
+        "plateplus": {
+          "rmse": 3.1046118746964626,
+          "sse": 144540.6689280242,
+          "peak": 39.966924842175985,
+          "over": 76,
+          "median": 1.3398666630969722,
+          "p95": 13.942446718013244,
+          "p99": 24.94606776079033,
+          "rim_wins": 633,
+          "rim_losses": 267,
+          "ties": 0,
+          "new_over_voxel": 2,
+          "fixed_over_voxel": 14
+        }
+      }
+    },
+    "families": {
+      "PHerc0125": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.364922407762038,
+            "sse": 11549.156866464251,
+            "peak": 27.122804975240214,
+            "over": 8,
+            "median": 1.802970683881515,
+            "p95": 18.75298550783893,
+            "p99": 23.858247844956818,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 3.4853537541219892,
+            "sse": 12390.644607199689,
+            "peak": 29.148902774236294,
+            "over": 9,
+            "median": 1.7874299413647035,
+            "p95": 20.380823073990445,
+            "p99": 25.23732211457267,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          },
+          "rim": {
+            "rmse": 2.9039466344583524,
+            "sse": 8601.564176897633,
+            "peak": 27.795374845447498,
+            "over": 7,
+            "median": 1.6159858906656779,
+            "p95": 18.28729762964983,
+            "p99": 23.744197427888487
+          },
+          "plateplus": {
+            "rmse": 3.440827457257283,
+            "sse": 12076.079462427932,
+            "peak": 25.288907558422537,
+            "over": 10,
+            "median": 1.7062295700006576,
+            "p95": 19.315474960086622,
+            "p99": 23.657583241467403,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          }
+        }
+      },
+      "PHerc0175A": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.060738448990484,
+            "sse": 9555.48225019125,
+            "peak": 29.213780380513473,
+            "over": 8,
+            "median": 1.3700783737737718,
+            "p95": 13.684520563230139,
+            "p99": 25.75822971882109,
+            "rim_wins": 50,
+            "rim_losses": 10,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          },
+          "kernel": {
+            "rmse": 2.679622472063262,
+            "sse": 7323.9841246421565,
+            "peak": 22.765784717134686,
+            "over": 8,
+            "median": 1.213752960487776,
+            "p95": 13.043709280338582,
+            "p99": 22.170089577796535,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          },
+          "rim": {
+            "rmse": 2.4230153020526437,
+            "sse": 5988.423217060888,
+            "peak": 22.833338333196583,
+            "over": 5,
+            "median": 1.0033909637545801,
+            "p95": 9.27817062699905,
+            "p99": 22.58439935252589
+          },
+          "plateplus": {
+            "rmse": 2.9589383824205258,
+            "sse": 8930.422677980625,
+            "peak": 24.942604732531425,
+            "over": 7,
+            "median": 1.2853654720632544,
+            "p95": 13.801094511393162,
+            "p99": 21.49835295027749,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 3
+          }
+        }
+      },
+      "PHerc0191": {
+        "holes": 60,
+        "points": 972,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.700807633727836,
+            "sse": 21478.859821853104,
+            "peak": 31.29417056863282,
+            "over": 9,
+            "median": 1.7906083633259393,
+            "p95": 19.237391143958853,
+            "p99": 25.582564538728512,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 2
+          },
+          "kernel": {
+            "rmse": 4.634612436574601,
+            "sse": 20878.202729008903,
+            "peak": 29.821432401019894,
+            "over": 9,
+            "median": 1.5802305049741259,
+            "p95": 18.976866019978257,
+            "p99": 24.734142444624858,
+            "rim_wins": 41,
+            "rim_losses": 19,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 3.9636665584592983,
+            "sse": 15270.754314222419,
+            "peak": 27.351979518243187,
+            "over": 8,
+            "median": 1.265108196752279,
+            "p95": 17.292963028699234,
+            "p99": 23.51733200753673
+          },
+          "plateplus": {
+            "rmse": 4.343060985537311,
+            "sse": 18334.037719821616,
+            "peak": 27.573618837156236,
+            "over": 7,
+            "median": 1.5035020031944517,
+            "p95": 18.173441700574145,
+            "p99": 23.860533686146802,
+            "rim_wins": 38,
+            "rim_losses": 22,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc0257": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.4900549678560076,
+            "sse": 12424.093352229525,
+            "peak": 27.179922215772304,
+            "over": 7,
+            "median": 1.4751105946842138,
+            "p95": 15.965147697199724,
+            "p99": 23.210513218532515,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 3.127581854051272,
+            "sse": 9977.403618866609,
+            "peak": 19.490648124327315,
+            "over": 8,
+            "median": 1.4401835613448726,
+            "p95": 15.11825663543488,
+            "p99": 19.07787400276876,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 3.1059846719003184,
+            "sse": 9840.083597721325,
+            "peak": 19.445874694223047,
+            "over": 7,
+            "median": 1.2925400720548308,
+            "p95": 14.956018861550744,
+            "p99": 19.387833192651385
+          },
+          "plateplus": {
+            "rmse": 3.321018887627833,
+            "sse": 11249.749781020424,
+            "peak": 23.38529544646184,
+            "over": 7,
+            "median": 1.47122606591463,
+            "p95": 14.730513060075547,
+            "p99": 20.765287438911873,
+            "rim_wins": 48,
+            "rim_losses": 12,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc0268": {
+        "holes": 60,
+        "points": 972,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.7784916019896375,
+            "sse": 13877.242820289643,
+            "peak": 26.243628508716984,
+            "over": 5,
+            "median": 1.3679995320577554,
+            "p95": 20.471055661194267,
+            "p99": 24.982204719586043,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 3.429826213491915,
+            "sse": 11434.324034823112,
+            "peak": 28.496985450293437,
+            "over": 4,
+            "median": 1.2810552355495206,
+            "p95": 16.874905106467452,
+            "p99": 27.873672146728246,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 3.2973892487825913,
+            "sse": 10568.338133963385,
+            "peak": 23.557533045109558,
+            "over": 5,
+            "median": 1.1486226679738138,
+            "p95": 17.250891279978,
+            "p99": 23.10228478016506
+          },
+          "plateplus": {
+            "rmse": 3.6652775186719233,
+            "sse": 13058.10002879312,
+            "peak": 27.178060572378953,
+            "over": 5,
+            "median": 1.20898187267413,
+            "p95": 19.190887304433193,
+            "p99": 26.175396696260613,
+            "rim_wins": 41,
+            "rim_losses": 19,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc0358": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.3041861105513113,
+            "sse": 5415.4591046987325,
+            "peak": 19.744491918971473,
+            "over": 2,
+            "median": 1.5831295015617128,
+            "p95": 6.999427672624835,
+            "p99": 15.676188118036663,
+            "rim_wins": 47,
+            "rim_losses": 13,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.0048885764209903,
+            "sse": 4099.969767940653,
+            "peak": 18.432085671154116,
+            "over": 2,
+            "median": 1.247697699879407,
+            "p95": 6.585758378298982,
+            "p99": 15.085413438046304,
+            "rim_wins": 47,
+            "rim_losses": 13,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 1.730281940696152,
+            "sse": 3053.7531061852274,
+            "peak": 15.78071797617951,
+            "over": 2,
+            "median": 1.0425653575978213,
+            "p95": 6.738500285148698,
+            "p99": 13.721422520914679
+          },
+          "plateplus": {
+            "rmse": 2.106191229404088,
+            "sse": 4524.762324715079,
+            "peak": 21.81754925620786,
+            "over": 2,
+            "median": 1.4782840724868156,
+            "p95": 6.012121802895435,
+            "p99": 17.159713840641157,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc0483A": {
+        "holes": 60,
+        "points": 1036,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.8994102712643333,
+            "sse": 3737.638716213488,
+            "peak": 16.850141205097053,
+            "over": 3,
+            "median": 1.3034642793098938,
+            "p95": 8.357939755200801,
+            "p99": 15.339987779816955,
+            "rim_wins": 48,
+            "rim_losses": 12,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 1.7160551079341448,
+            "sse": 3050.8595582716766,
+            "peak": 14.370210454609479,
+            "over": 3,
+            "median": 1.0722610152755903,
+            "p95": 6.171534469445055,
+            "p99": 14.027542499649721,
+            "rim_wins": 38,
+            "rim_losses": 22,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 1.5697831211768942,
+            "sse": 2552.930933243019,
+            "peak": 15.820955244543383,
+            "over": 2,
+            "median": 1.0139692943906489,
+            "p95": 5.777021717889082,
+            "p99": 14.313726553306847
+          },
+          "plateplus": {
+            "rmse": 1.7975977699441432,
+            "sse": 3347.6866212384507,
+            "peak": 16.360020173742296,
+            "over": 3,
+            "median": 1.1172244908579452,
+            "p95": 8.281846041880506,
+            "p99": 15.152625277467566,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "PHerc0490B": {
+        "holes": 60,
+        "points": 1036,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.440195553749946,
+            "sse": 12261.00348417037,
+            "peak": 29.36511208425563,
+            "over": 8,
+            "median": 1.4382590683187773,
+            "p95": 19.74930568381794,
+            "p99": 24.836143552940484,
+            "rim_wins": 42,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 3.4928256958009163,
+            "sse": 12639.025269532054,
+            "peak": 25.70688448008573,
+            "over": 8,
+            "median": 1.3149079137123918,
+            "p95": 17.591198144537913,
+            "p99": 25.346087190728255,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 3.1481424199846257,
+            "sse": 10267.589521580896,
+            "peak": 27.638785946058857,
+            "over": 7,
+            "median": 1.2530031203282648,
+            "p95": 15.902071982943744,
+            "p99": 25.15761885652373
+          },
+          "plateplus": {
+            "rmse": 3.2952703477349976,
+            "sse": 11249.723704589347,
+            "peak": 26.5297185889345,
+            "over": 8,
+            "median": 1.3102957407364066,
+            "p95": 17.080210488867532,
+            "p99": 23.370465486138688,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "PHerc0813": {
+        "holes": 60,
+        "points": 1004,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.723522929990791,
+            "sse": 22400.91554562938,
+            "peak": 41.1807343454552,
+            "over": 7,
+            "median": 1.6020380080396546,
+            "p95": 25.563131340569637,
+            "p99": 35.515369228627954,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          },
+          "kernel": {
+            "rmse": 4.1778193506830155,
+            "sse": 17523.991225049216,
+            "peak": 39.124337056576934,
+            "over": 7,
+            "median": 1.4606274477680459,
+            "p95": 20.697446125565538,
+            "p99": 31.99366629663333,
+            "rim_wins": 44,
+            "rim_losses": 16,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          },
+          "rim": {
+            "rmse": 3.8876998967490786,
+            "sse": 15174.66732913153,
+            "peak": 36.57724859207916,
+            "over": 5,
+            "median": 1.3126037700111726,
+            "p95": 20.222938702970325,
+            "p99": 28.08462053733515
+          },
+          "plateplus": {
+            "rmse": 4.333521436868596,
+            "sse": 18854.525675974855,
+            "peak": 39.966924842175985,
+            "over": 7,
+            "median": 1.412413665979918,
+            "p95": 23.874285485099055,
+            "p99": 32.26445030407769,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          }
+        }
+      },
+      "PHerc0826": {
+        "holes": 60,
+        "points": 1036,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.535160452168221,
+            "sse": 21308.116818679453,
+            "peak": 31.658423299500107,
+            "over": 7,
+            "median": 1.420517864318595,
+            "p95": 12.778450824391422,
+            "p99": 29.728428718820282,
+            "rim_wins": 47,
+            "rim_losses": 13,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 4
+          },
+          "kernel": {
+            "rmse": 4.250053402688013,
+            "sse": 18713.220267025157,
+            "peak": 35.53106403815906,
+            "over": 5,
+            "median": 1.153906805620082,
+            "p95": 12.852032833389766,
+            "p99": 30.879082367209936,
+            "rim_wins": 38,
+            "rim_losses": 22,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          },
+          "rim": {
+            "rmse": 4.154049579749629,
+            "sse": 17877.34851581472,
+            "peak": 34.46667313577676,
+            "over": 3,
+            "median": 1.0092058567508484,
+            "p95": 9.924696042340383,
+            "p99": 27.35736627861894
+          },
+          "plateplus": {
+            "rmse": 4.335858784110237,
+            "sse": 19476.459565992758,
+            "peak": 32.78894060080587,
+            "over": 6,
+            "median": 1.221033032896818,
+            "p95": 12.51809159400461,
+            "p99": 29.45271045164573,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          }
+        }
+      },
+      "PHerc0846B": {
+        "holes": 60,
+        "points": 1020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.236514374616319,
+            "sse": 5102.0364788227325,
+            "peak": 17.460252476477702,
+            "over": 4,
+            "median": 1.3629768421259765,
+            "p95": 10.920143656699071,
+            "p99": 15.638218117189899,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.0637492074912664,
+            "sse": 4344.242007249248,
+            "peak": 15.972252243146837,
+            "over": 4,
+            "median": 1.2352664451626105,
+            "p95": 11.125792698621364,
+            "p99": 15.216216555446278,
+            "rim_wins": 42,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 1.7971822432002362,
+            "sse": 3294.461295579718,
+            "peak": 13.717493946013434,
+            "over": 4,
+            "median": 1.1489859027237235,
+            "p95": 10.164766044201187,
+            "p99": 13.061115735727684
+          },
+          "plateplus": {
+            "rmse": 2.0655321802967155,
+            "sse": 4351.75165159813,
+            "peak": 17.742110213953488,
+            "over": 4,
+            "median": 1.2463768555390422,
+            "p95": 10.985366662995967,
+            "p99": 15.857095845930555,
+            "rim_wins": 42,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc1203": {
+        "holes": 60,
+        "points": 988,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.765144770552655,
+            "sse": 7554.273294889317,
+            "peak": 21.42464317989156,
+            "over": 1,
+            "median": 1.2904178266916588,
+            "p95": 5.552324052302297,
+            "p99": 12.79077411989197,
+            "rim_wins": 49,
+            "rim_losses": 11,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 2.494663730527941,
+            "sse": 6148.666962870643,
+            "peak": 20.368247013026714,
+            "over": 1,
+            "median": 0.9755600605550654,
+            "p95": 5.666589234142772,
+            "p99": 12.655923978922528,
+            "rim_wins": 37,
+            "rim_losses": 23,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 2.4060560042531427,
+            "sse": 5719.636229655368,
+            "peak": 20.14735429645549,
+            "over": 1,
+            "median": 0.9433106084155959,
+            "p95": 4.930474099441701,
+            "p99": 12.06492528067224
+          },
+          "plateplus": {
+            "rmse": 2.553878783930649,
+            "sse": 6444.029280894958,
+            "peak": 18.309517280911706,
+            "over": 1,
+            "median": 1.1496839799060554,
+            "p95": 5.560965516789347,
+            "p99": 12.290589974439353,
+            "rim_wins": 39,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc1218": {
+        "holes": 60,
+        "points": 956,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.3394949769462288,
+            "sse": 1715.2999343605543,
+            "peak": 5.704680023309467,
+            "over": 0,
+            "median": 1.0818496448695791,
+            "p95": 4.216943003655401,
+            "p99": 5.346053600258082,
+            "rim_wins": 48,
+            "rim_losses": 12,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 0.9531394826106568,
+            "sse": 868.5019788856131,
+            "peak": 3.966818794476676,
+            "over": 0,
+            "median": 0.8426126188135294,
+            "p95": 3.4964862312645937,
+            "p99": 3.848398212869385,
+            "rim_wins": 36,
+            "rim_losses": 24,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 0.9105005865691179,
+            "sse": 792.5348201444286,
+            "peak": 3.855568379506791,
+            "over": 0,
+            "median": 0.8407137704286384,
+            "p95": 2.7611248283504466,
+            "p99": 3.8315030092222204
+          },
+          "plateplus": {
+            "rmse": 1.0276680836548533,
+            "sse": 1009.6332157956737,
+            "peak": 3.8989690566616053,
+            "over": 0,
+            "median": 0.970179827727076,
+            "p95": 3.5619435750730504,
+            "p99": 3.8905846473162953,
+            "rim_wins": 41,
+            "rim_losses": 19,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc1451": {
+        "holes": 60,
+        "points": 940,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.0881960300119533,
+            "sse": 4098.928900172222,
+            "peak": 15.422223317396005,
+            "over": 1,
+            "median": 1.7190234728705338,
+            "p95": 5.521963210275759,
+            "p99": 10.065817169348197,
+            "rim_wins": 48,
+            "rim_losses": 12,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 1.9244581976864736,
+            "sse": 3481.3269933641104,
+            "peak": 17.880468368353437,
+            "over": 1,
+            "median": 1.3374626573363688,
+            "p95": 6.299016169459035,
+            "p99": 11.952746475009324,
+            "rim_wins": 27,
+            "rim_losses": 33,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "rim": {
+            "rmse": 1.9042737876190008,
+            "sse": 3408.6831387200464,
+            "peak": 15.5948144255332,
+            "over": 1,
+            "median": 1.4164414232879972,
+            "p95": 5.39467680227975,
+            "p99": 11.23437373170244
+          },
+          "plateplus": {
+            "rmse": 1.8747155541014426,
+            "sse": 3303.6849042624863,
+            "peak": 14.857771806370977,
+            "over": 1,
+            "median": 1.465175831364772,
+            "p95": 5.551922313333396,
+            "p99": 9.755267734183583,
+            "rim_wins": 35,
+            "rim_losses": 25,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "PHerc1545": {
+        "holes": 60,
+        "points": 956,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.0770078385523316,
+            "sse": 9051.38624001794,
+            "peak": 23.527826023793782,
+            "over": 8,
+            "median": 1.5562735757222754,
+            "p95": 14.2013985674595,
+            "p99": 20.770528405637585,
+            "rim_wins": 49,
+            "rim_losses": 11,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 3.0452626891686574,
+            "sse": 8865.585352816843,
+            "peak": 23.6474723863611,
+            "over": 8,
+            "median": 1.385600022384767,
+            "p95": 10.556795035691875,
+            "p99": 18.8166232451958,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 2.6588990315406744,
+            "sse": 6758.675321291107,
+            "peak": 20.950151736624,
+            "over": 7,
+            "median": 1.3603684694072706,
+            "p95": 11.932115043778692,
+            "p99": 18.246754177063636
+          },
+          "plateplus": {
+            "rmse": 2.9518489902452836,
+            "sse": 8330.022312918769,
+            "peak": 19.890065811835996,
+            "over": 8,
+            "median": 1.482650631388628,
+            "p95": 14.98794402211854,
+            "p99": 18.511675290000042,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      }
+    },
+    "shapes": {
+      "3x3": {
+        "holes": 469,
+        "points": 4221,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.2402760549842284,
+            "sse": 44317.92059968003,
+            "peak": 41.1807343454552,
+            "over": 30,
+            "median": 1.4056698048191978,
+            "p95": 11.978141689235281,
+            "p99": 24.544694468318752,
+            "rim_wins": 341,
+            "rim_losses": 128,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2
+          },
+          "kernel": {
+            "rmse": 2.8943409117422365,
+            "sse": 35360.200511797586,
+            "peak": 39.124337056576934,
+            "over": 31,
+            "median": 1.1846856305200706,
+            "p95": 11.216255001274654,
+            "p99": 21.621370409532258,
+            "rim_wins": 301,
+            "rim_losses": 168,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          },
+          "rim": {
+            "rmse": 2.703354911562709,
+            "sse": 30847.6073503902,
+            "peak": 36.57724859207916,
+            "over": 28,
+            "median": 1.103473054571546,
+            "p95": 11.58779538301101,
+            "p99": 20.877023512949833
+          },
+          "plateplus": {
+            "rmse": 3.076310706876124,
+            "sse": 39946.2252128809,
+            "peak": 39.966924842175985,
+            "over": 31,
+            "median": 1.238146403539254,
+            "p95": 12.578434262996227,
+            "p99": 23.95870870745527,
+            "rim_wins": 316,
+            "rim_losses": 153,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3
+          }
+        }
+      },
+      "5x5": {
+        "holes": 431,
+        "points": 10775,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.2982027451930924,
+            "sse": 117211.97302900194,
+            "peak": 31.658423299500107,
+            "over": 48,
+            "median": 1.572636724766523,
+            "p95": 14.33130888776375,
+            "p99": 28.9658200795926,
+            "rim_wins": 334,
+            "rim_losses": 97,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 13
+          },
+          "kernel": {
+            "rmse": 3.142106051601789,
+            "sse": 106379.7479857481,
+            "peak": 35.53106403815906,
+            "over": 46,
+            "median": 1.3409228886983766,
+            "p95": 14.8720691486261,
+            "p99": 26.638983432849056,
+            "rim_wins": 298,
+            "rim_losses": 133,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 11
+          },
+          "rim": {
+            "rmse": 2.863026748476031,
+            "sse": 88321.83630082151,
+            "peak": 34.46667313577676,
+            "over": 36,
+            "median": 1.252413989432387,
+            "p95": 12.984300571857148,
+            "p99": 23.25339409834495
+          },
+          "plateplus": {
+            "rmse": 3.1156284996836745,
+            "sse": 104594.44371514332,
+            "peak": 32.78894060080587,
+            "over": 45,
+            "median": 1.4193410567697997,
+            "p95": 14.717668465902584,
+            "p99": 26.157475279780897,
+            "rim_wins": 317,
+            "rim_losses": 114,
+            "ties": 0,
+            "new_over_voxel": 2,
+            "fixed_over_voxel": 11
+          }
+        }
+      }
+    },
+    "primary": "plateplus",
+    "regular": {
+      "holes": 876,
+      "points": 14588,
+      "scores": {
+        "biharmonic": {
+          "rmse": 2.405526499051922,
+          "sse": 84414.30427670687,
+          "peak": 31.57842058812094,
+          "over": 54,
+          "median": 1.4504116893121162,
+          "p95": 9.95701685912691,
+          "p99": 19.361870092405603,
+          "rim_wins": 653,
+          "rim_losses": 223,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 14
+        },
+        "kernel": {
+          "rmse": 2.2971812301459984,
+          "sse": 76981.48292112257,
+          "peak": 27.440522223911767,
+          "over": 53,
+          "median": 1.236994875024312,
+          "p95": 9.866034257759047,
+          "p99": 19.045770066288775,
+          "rim_wins": 581,
+          "rim_losses": 295,
+          "ties": 0,
+          "new_over_voxel": 1,
+          "fixed_over_voxel": 13
+        },
+        "rim": {
+          "rmse": 2.052268547620135,
+          "sse": 61441.82872234395,
+          "peak": 27.638785946058857,
+          "over": 41,
+          "median": 1.153976548151511,
+          "p95": 8.788328723621937,
+          "p99": 17.47791599175371
+        },
+        "plateplus": {
+          "rmse": 2.2866165689370717,
+          "sse": 76275.04048272813,
+          "peak": 27.178060572378953,
+          "over": 52,
+          "median": 1.3154628056267916,
+          "p95": 10.08386416835349,
+          "p99": 19.465923452971346,
+          "rim_wins": 612,
+          "rim_losses": 264,
+          "ties": 0,
+          "new_over_voxel": 2,
+          "fixed_over_voxel": 13
+        }
+      }
+    },
+    "bands": {
+      "0": {
+        "holes": 300,
+        "points": 5116,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.4915941981701815,
+            "sse": 11382.349237308468,
+            "peak": 8.790526606211117,
+            "over": 0,
+            "median": 1.3178402051340488,
+            "p95": 4.7277060675979685,
+            "p99": 5.536546810925901,
+            "rim_wins": 237,
+            "rim_losses": 63,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          },
+          "kernel": {
+            "rmse": 1.1605923027782556,
+            "sse": 6891.121507559774,
+            "peak": 9.704514483696682,
+            "over": 1,
+            "median": 0.9662167122421657,
+            "p95": 3.9240830331034626,
+            "p99": 5.008734699340407,
+            "rim_wins": 188,
+            "rim_losses": 112,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 1.1080051023377173,
+            "sse": 6280.78686962162,
+            "peak": 8.717270388639687,
+            "over": 0,
+            "median": 0.9309796219688707,
+            "p95": 3.8539612220831856,
+            "p99": 5.075965756661862
+          },
+          "plateplus": {
+            "rmse": 1.2616459023824715,
+            "sse": 8143.3949594202295,
+            "peak": 8.543744299326336,
+            "over": 0,
+            "median": 1.135571694302636,
+            "p95": 3.9586912668555443,
+            "p99": 5.036850166646399,
+            "rim_wins": 229,
+            "rim_losses": 71,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0
+          }
+        }
+      },
+      "1": {
+        "holes": 300,
+        "points": 4860,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.7724262174679677,
+            "sse": 15267.664224347543,
+            "peak": 21.589657296793813,
+            "over": 6,
+            "median": 1.29132050574214,
+            "p95": 5.1849908780736,
+            "p99": 13.474175213462427,
+            "rim_wins": 210,
+            "rim_losses": 90,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "kernel": {
+            "rmse": 1.7801175195279397,
+            "sse": 15400.45734298528,
+            "peak": 20.882110302053057,
+            "over": 6,
+            "median": 1.217984299707593,
+            "p95": 5.705492523791307,
+            "p99": 18.397749604648457,
+            "rim_wins": 196,
+            "rim_losses": 104,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          },
+          "rim": {
+            "rmse": 1.5656209749479673,
+            "sse": 11912.681520777536,
+            "peak": 20.928972442805147,
+            "over": 5,
+            "median": 1.1269544898922168,
+            "p95": 5.357322932774473,
+            "p99": 12.369255899453458
+          },
+          "plateplus": {
+            "rmse": 1.7650312916596518,
+            "sse": 15140.53033821341,
+            "peak": 22.523951089007074,
+            "over": 6,
+            "median": 1.2115489761426685,
+            "p95": 5.215989315237457,
+            "p99": 16.82629375873846,
+            "rim_wins": 194,
+            "rim_losses": 106,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1
+          }
+        }
+      },
+      "2": {
+        "holes": 300,
+        "points": 5020,
+        "scores": {
+          "biharmonic": {
+            "rmse": 5.183483580113279,
+            "sse": 134879.88016702596,
+            "peak": 41.1807343454552,
+            "over": 72,
+            "median": 2.005439442795322,
+            "p95": 23.365460410799958,
+            "p99": 31.2970130688277,
+            "rim_wins": 228,
+            "rim_losses": 72,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 14
+          },
+          "kernel": {
+            "rmse": 4.877960223865879,
+            "sse": 119448.36964700063,
+            "peak": 39.124337056576934,
+            "over": 70,
+            "median": 2.020014487902599,
+            "p95": 21.226768295567737,
+            "p99": 29.155628070504125,
+            "rim_wins": 215,
+            "rim_losses": 85,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 12
+          },
+          "rim": {
+            "rmse": 4.48494549662887,
+            "sse": 100975.97526081256,
+            "peak": 36.57724859207916,
+            "over": 59,
+            "median": 1.8196193300199024,
+            "p95": 20.857455696668815,
+            "p99": 27.64035183505274
+          },
+          "plateplus": {
+            "rmse": 4.914746158943584,
+            "sse": 121256.74363039059,
+            "peak": 39.966924842175985,
+            "over": 70,
+            "median": 1.859230645460182,
+            "p95": 21.89593656572058,
+            "p99": 27.182016155026723,
+            "rim_wins": 210,
+            "rim_losses": 90,
+            "ties": 0,
+            "new_over_voxel": 2,
+            "fixed_over_voxel": 13
+          }
+        }
+      }
+    },
+    "decisions": {
+      "biharmonic": {
+        "macro": [
+          3.120256557915339,
+          2.657391401812784
+        ],
+        "families_won": 15,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": true,
+        "percent_reduction": 14.107349927124035,
+        "paired_papyrus_percentile95_pct": [
+          11.769661358940091,
+          16.598289697579517
+        ],
+        "delete_one_papyrus_pct": [
+          13.543636390965085,
+          15.007609551350187
+        ]
+      },
+      "kernel": {
+        "macro": [
+          2.8986608114210077,
+          2.657391401812784
+        ],
+        "families_won": 15,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": true,
+        "percent_reduction": 8.306970769533283,
+        "paired_papyrus_percentile95_pct": [
+          5.1659656793741915,
+          11.459382582444285
+        ],
+        "delete_one_papyrus_pct": [
+          7.282736965945647,
+          9.262242926238706
+        ]
+      },
+      "plateplus": {
+        "macro": [
+          2.938080426120392,
+          2.657391401812784
+        ],
+        "families_won": 14,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "regular": true
+        },
+        "passed": true,
+        "percent_reduction": 9.199670236490986,
+        "paired_papyrus_percentile95_pct": [
+          6.962325060414332,
+          11.717323145774275
+        ],
+        "delete_one_papyrus_pct": [
+          8.638211792764327,
+          10.004404266724343
+        ]
+      }
+    }
+  },
+  "fresh": {
+    "all": {
+      "holes": 1080,
+      "points": 15360,
+      "scores": {
+        "biharmonic": {
+          "rmse": 3.6221079619143857,
+          "sse": 201518.07110804864,
+          "peak": 39.6417708767683,
+          "over": 96,
+          "median": 1.384973626932928,
+          "p95": 14.256046261795762,
+          "p99": 27.076036492036685,
+          "rim_wins": 778,
+          "rim_losses": 301,
+          "ties": 1,
+          "new_over_voxel": 3,
+          "fixed_over_voxel": 13,
+          "normal": 2.5528948170434096,
+          "tangent": 2.569512432520318,
+          "triangles": 47100,
+          "mean_angle": 7.42893832218784,
+          "flips": 580,
+          "degenerate": 0
+        },
+        "kernel": {
+          "rmse": 3.26730352808739,
+          "sse": 163972.18321385942,
+          "peak": 29.60228799783582,
+          "over": 91,
+          "median": 1.1178224963391983,
+          "p95": 14.284372646735616,
+          "p99": 24.802813017219037,
+          "rim_wins": 651,
+          "rim_losses": 429,
+          "ties": 0,
+          "new_over_voxel": 6,
+          "fixed_over_voxel": 11,
+          "normal": 2.324526344241346,
+          "tangent": 2.296050874780493,
+          "triangles": 47100,
+          "mean_angle": 6.68665370144182,
+          "flips": 482,
+          "degenerate": 0
+        },
+        "rim": {
+          "rmse": 3.1524713892859224,
+          "sse": 152648.8452136906,
+          "peak": 34.09497342547578,
+          "over": 86,
+          "median": 1.059318310820949,
+          "p95": 12.774029336959691,
+          "p99": 23.58611065033613,
+          "normal": 2.22393186616349,
+          "tangent": 2.234323816041196,
+          "triangles": 47100,
+          "mean_angle": 6.3342431998825335,
+          "flips": 442,
+          "degenerate": 0
+        }
+      }
+    },
+    "supported": {
+      "holes": 1079,
+      "points": 15351,
+      "scores": {
+        "biharmonic": {
+          "rmse": 3.60978759846677,
+          "sse": 200032.226434289,
+          "peak": 39.6417708767683,
+          "over": 95,
+          "median": 1.384151734565229,
+          "p95": 14.226118784994966,
+          "p99": 27.080904100379236,
+          "rim_wins": 778,
+          "rim_losses": 301,
+          "ties": 0,
+          "new_over_voxel": 3,
+          "fixed_over_voxel": 13,
+          "normal": 2.5480122266382828,
+          "tangent": 2.5569904573436157,
+          "triangles": 47070,
+          "mean_angle": 7.4085394520904835,
+          "flips": 575,
+          "degenerate": 0
+        },
+        "kernel": {
+          "rmse": 3.2516008627154305,
+          "sse": 162304.7133239905,
+          "peak": 29.60228799783582,
+          "over": 90,
+          "median": 1.1176415147846663,
+          "p95": 14.083802515855176,
+          "p99": 24.804829919744318,
+          "rim_wins": 650,
+          "rim_losses": 429,
+          "ties": 0,
+          "new_over_voxel": 6,
+          "fixed_over_voxel": 11,
+          "normal": 2.3184648786908992,
+          "tangent": 2.279830865807489,
+          "triangles": 47070,
+          "mean_angle": 6.664877416346424,
+          "flips": 477,
+          "degenerate": 0
+        },
+        "rim": {
+          "rmse": 3.1380106712008775,
+          "sse": 151163.000539931,
+          "peak": 34.09497342547578,
+          "over": 85,
+          "median": 1.058179608904377,
+          "p95": 12.715832925095121,
+          "p99": 23.586677135216462,
+          "normal": 2.2181176758983505,
+          "tangent": 2.219699292345222,
+          "triangles": 47070,
+          "mean_angle": 6.313146627349036,
+          "flips": 437,
+          "degenerate": 0
+        }
+      }
+    },
+    "families": {
+      "PHerc0125": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.21325424715457,
+            "sse": 45443.869058985016,
+            "peak": 30.287206469018642,
+            "over": 20,
+            "median": 1.2672289124847826,
+            "p95": 19.409402427603254,
+            "p99": 28.585190664927907,
+            "rim_wins": 120,
+            "rim_losses": 59,
+            "ties": 1,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 2.796325073462894,
+            "tangent": 3.1515198610652546,
+            "triangles": 7850,
+            "mean_angle": 7.887419033939151,
+            "flips": 125,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.93462727082247,
+            "sse": 39632.10690636769,
+            "peak": 29.60228799783582,
+            "over": 18,
+            "median": 1.0580189858432507,
+            "p95": 15.793452027722608,
+            "p99": 28.11186024409291,
+            "rim_wins": 110,
+            "rim_losses": 70,
+            "ties": 0,
+            "new_over_voxel": 3,
+            "fixed_over_voxel": 1,
+            "normal": 2.6260044129473203,
+            "tangent": 2.9300840574087768,
+            "triangles": 7850,
+            "mean_angle": 7.547775849481414,
+            "flips": 116,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.8565891077945764,
+            "sse": 38075.59563868101,
+            "peak": 30.885282719453226,
+            "over": 20,
+            "median": 1.007612411275472,
+            "p95": 14.507843985148307,
+            "p99": 26.296355820536782,
+            "normal": 2.503592831657906,
+            "tangent": 2.9334795856850464,
+            "triangles": 7850,
+            "mean_angle": 7.080165194499943,
+            "flips": 99,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0175A": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.8383255721847775,
+            "sse": 37715.82258710425,
+            "peak": 28.703988690682475,
+            "over": 21,
+            "median": 1.4368418828232459,
+            "p95": 17.141351890472315,
+            "p99": 25.062151898085496,
+            "rim_wins": 133,
+            "rim_losses": 47,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.4007964160229323,
+            "tangent": 2.9948154812774432,
+            "triangles": 7850,
+            "mean_angle": 8.209619652069351,
+            "flips": 123,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.213859649824881,
+            "sse": 26441.968252857612,
+            "peak": 21.30577141005083,
+            "over": 19,
+            "median": 1.2120380839024452,
+            "p95": 15.943909515208222,
+            "p99": 20.35310050750554,
+            "rim_wins": 114,
+            "rim_losses": 66,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 2.1688974955197793,
+            "tangent": 2.3716613381131237,
+            "triangles": 7850,
+            "mean_angle": 7.253491631533759,
+            "flips": 96,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.079853085724853,
+            "sse": 24282.86727590118,
+            "peak": 23.57421446784916,
+            "over": 19,
+            "median": 1.1199374612668578,
+            "p95": 14.597937685397175,
+            "p99": 20.804555199781124,
+            "normal": 2.0308490120908784,
+            "tangent": 2.3154151506238354,
+            "triangles": 7850,
+            "mean_angle": 6.785021294522592,
+            "flips": 91,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0826": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.103065183416795,
+            "sse": 43097.96838237977,
+            "peak": 39.6417708767683,
+            "over": 22,
+            "median": 1.4884247468377687,
+            "p95": 14.985015142918614,
+            "p99": 30.77777287923819,
+            "rim_wins": 134,
+            "rim_losses": 46,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 2,
+            "normal": 2.9997190001968996,
+            "tangent": 2.7994338390511766,
+            "triangles": 7850,
+            "mean_angle": 8.2849845502637,
+            "flips": 114,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.5817043811989144,
+            "sse": 32841.23206220671,
+            "peak": 29.214243288531595,
+            "over": 20,
+            "median": 1.2619552760830324,
+            "p95": 15.295790797419336,
+            "p99": 28.911080130592982,
+            "rim_wins": 118,
+            "rim_losses": 62,
+            "ties": 0,
+            "new_over_voxel": 3,
+            "fixed_over_voxel": 2,
+            "normal": 2.6613234967917068,
+            "tangent": 2.3970739495734916,
+            "triangles": 7850,
+            "mean_angle": 7.329028033755241,
+            "flips": 87,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.4355386097368497,
+            "sse": 30215.48937982107,
+            "peak": 34.09497342547578,
+            "over": 21,
+            "median": 1.1301856309202338,
+            "p95": 13.580292993636807,
+            "p99": 29.43463089999811,
+            "normal": 2.5553947893130737,
+            "tangent": 2.296275900179287,
+            "triangles": 7850,
+            "mean_angle": 6.8420541493656195,
+            "flips": 81,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0846B": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.070998219555451,
+            "sse": 24143.436965152643,
+            "peak": 26.623059411862382,
+            "over": 7,
+            "median": 1.4168138533061825,
+            "p95": 8.185640826395987,
+            "p99": 22.56387602711037,
+            "rim_wins": 133,
+            "rim_losses": 47,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 2.386147600789942,
+            "tangent": 1.9332174455443842,
+            "triangles": 7850,
+            "mean_angle": 6.640659256026858,
+            "flips": 71,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.9086537879443455,
+            "sse": 21658.283156794852,
+            "peak": 26.543713905306735,
+            "over": 9,
+            "median": 1.132322551335843,
+            "p95": 8.215889176098063,
+            "p99": 24.98319020092524,
+            "rim_wins": 103,
+            "rim_losses": 77,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.160685536679733,
+            "tangent": 1.9472300505348623,
+            "triangles": 7850,
+            "mean_angle": 5.973740424176231,
+            "flips": 53,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.7373460814246666,
+            "sse": 19182.2427378969,
+            "peak": 25.32174060052522,
+            "over": 7,
+            "median": 1.127488534488136,
+            "p95": 7.783055611699037,
+            "p99": 20.21627070124581,
+            "normal": 2.0749750624772303,
+            "tangent": 1.7853688861377057,
+            "triangles": 7850,
+            "mean_angle": 5.707190114828244,
+            "flips": 51,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1203": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.9902457630500763,
+            "sse": 10140.360185187277,
+            "peak": 25.103433252177904,
+            "over": 6,
+            "median": 1.2795645807963993,
+            "p95": 5.764927720423023,
+            "p99": 12.228853758309986,
+            "rim_wins": 135,
+            "rim_losses": 45,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 4,
+            "normal": 1.8716017039094788,
+            "tangent": 0.6768938316027974,
+            "triangles": 7850,
+            "mean_angle": 4.748437403942178,
+            "flips": 2,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 1.7775177588308038,
+            "sse": 8088.497620374742,
+            "peak": 20.752614866300647,
+            "over": 4,
+            "median": 0.9761014149373446,
+            "p95": 5.497791455041632,
+            "p99": 12.442467526973292,
+            "rim_wins": 101,
+            "rim_losses": 79,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 1.692491623671325,
+            "tangent": 0.5431772148767705,
+            "triangles": 7850,
+            "mean_angle": 4.126950307141249,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 1.676988900402748,
+            "sse": 7199.466936509487,
+            "peak": 23.540598534935587,
+            "over": 2,
+            "median": 0.9757837555329839,
+            "p95": 5.452290080415223,
+            "p99": 10.820786557654218,
+            "normal": 1.590635599469896,
+            "tangent": 0.531196914310562,
+            "triangles": 7850,
+            "mean_angle": 3.9366972062954746,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1218": {
+        "holes": 180,
+        "points": 2560,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.000811144769177,
+            "sse": 40976.61392923968,
+            "peak": 29.01484440618496,
+            "over": 20,
+            "median": 1.3262542698031279,
+            "p95": 16.225108154084882,
+            "p99": 25.29801333108999,
+            "rim_wins": 123,
+            "rim_losses": 57,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3,
+            "normal": 2.706559983204152,
+            "tangent": 2.946357560349251,
+            "triangles": 7850,
+            "mean_angle": 8.802510036885806,
+            "flips": 145,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.7138936365302757,
+            "sse": 35310.095215257796,
+            "peak": 27.854589986180326,
+            "over": 21,
+            "median": 1.1185679007524356,
+            "p95": 15.659391083809227,
+            "p99": 23.811443110135215,
+            "rim_wins": 105,
+            "rim_losses": 75,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 4,
+            "normal": 2.490941225390761,
+            "tangent": 2.7546719868450493,
+            "triangles": 7850,
+            "mean_angle": 7.888935962563022,
+            "flips": 130,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.627864344904813,
+            "sse": 33693.183244880966,
+            "peak": 24.88856693930373,
+            "over": 17,
+            "median": 1.0541668161932423,
+            "p95": 16.18187731993523,
+            "p99": 23.754657242396167,
+            "normal": 2.432535147933828,
+            "tangent": 2.691500038844172,
+            "triangles": 7850,
+            "mean_angle": 7.654331239783332,
+            "flips": 120,
+            "degenerate": 0
+          }
+        }
+      }
+    },
+    "shapes": {
+      "3x3": {
+        "holes": 360,
+        "points": 3240,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.0532571731211036,
+            "sse": 30204.509143298135,
+            "peak": 27.46057755109856,
+            "over": 30,
+            "median": 1.3259575302849926,
+            "p95": 12.866207535479752,
+            "p99": 19.858046278246015,
+            "rim_wins": 249,
+            "rim_losses": 110,
+            "ties": 1,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 6,
+            "normal": 2.1355609594733824,
+            "tangent": 2.18214544739543,
+            "triangles": 10800,
+            "mean_angle": 6.525341376062477,
+            "flips": 85,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.8327776125534703,
+            "sse": 25999.797967076614,
+            "peak": 27.821526840116206,
+            "over": 27,
+            "median": 1.1149069804379683,
+            "p95": 12.34788854444896,
+            "p99": 20.514722082600702,
+            "rim_wins": 219,
+            "rim_losses": 141,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 4,
+            "normal": 2.0021199434969543,
+            "tangent": 2.004032119013039,
+            "triangles": 10800,
+            "mean_angle": 5.972820786821242,
+            "flips": 74,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.6779303549327276,
+            "sse": 23235.047594219206,
+            "peak": 25.740609730402074,
+            "over": 24,
+            "median": 1.0511170886169536,
+            "p95": 10.656600409953587,
+            "p99": 19.83708958910752,
+            "normal": 1.8622954387081787,
+            "tangent": 1.9243613706465938,
+            "triangles": 10800,
+            "mean_angle": 5.706845896094543,
+            "flips": 76,
+            "degenerate": 0
+          }
+        }
+      },
+      "5x5": {
+        "holes": 360,
+        "points": 9000,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.9130101363201546,
+            "sse": 137804.83494249848,
+            "peak": 39.6417708767683,
+            "over": 44,
+            "median": 1.5235493028114977,
+            "p95": 21.383493463031087,
+            "p99": 30.193247758041142,
+            "rim_wins": 277,
+            "rim_losses": 83,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3,
+            "normal": 2.735555828831207,
+            "tangent": 2.7979247013263033,
+            "triangles": 25200,
+            "mean_angle": 8.141211587941669,
+            "flips": 383,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.507953094832274,
+            "sse": 110751.61423988997,
+            "peak": 29.60228799783582,
+            "over": 44,
+            "median": 1.2363258507921082,
+            "p95": 19.416578535299294,
+            "p99": 28.276439539262828,
+            "rim_wins": 235,
+            "rim_losses": 125,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 4,
+            "normal": 2.4877380049932274,
+            "tangent": 2.4732356406245737,
+            "triangles": 25200,
+            "mean_angle": 7.337639088577683,
+            "flips": 320,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.372897016112476,
+            "sse": 102387.908531704,
+            "peak": 34.09497342547578,
+            "over": 41,
+            "median": 1.1719771281870979,
+            "p95": 20.484829419770893,
+            "p99": 28.799044800422372,
+            "normal": 2.3747482536243774,
+            "tangent": 2.395204586921212,
+            "triangles": 25200,
+            "mean_angle": 6.870051064086423,
+            "flips": 288,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed0": {
+        "holes": 60,
+        "points": 60,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.0405007680508134,
+            "sse": 249.81860306495759,
+            "peak": 9.649554257503405,
+            "over": 1,
+            "median": 0.8500806074320149,
+            "p95": 2.6335687174920306,
+            "p99": 8.823980814376489,
+            "rim_wins": 39,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 1.634712225943582,
+            "tangent": 1.22121223493975,
+            "triangles": 360,
+            "mean_angle": 3.896274158612758,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 1.724297376556841,
+            "sse": 178.39208656804823,
+            "peak": 8.082657689156717,
+            "over": 0,
+            "median": 0.6326814941325901,
+            "p95": 2.5353552261430075,
+            "p99": 7.7844768197283045,
+            "rim_wins": 32,
+            "rim_losses": 28,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0,
+            "normal": 1.4283415971718694,
+            "tangent": 0.9659408494257388,
+            "triangles": 360,
+            "mean_angle": 3.19983745971164,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 1.969696436020476,
+            "sse": 232.7822430043059,
+            "peak": 11.880962905140493,
+            "over": 1,
+            "median": 0.5873702223455832,
+            "p95": 2.511936365011359,
+            "p99": 8.611785525821134,
+            "normal": 1.4052607955873895,
+            "tangent": 1.3801978649660571,
+            "triangles": 360,
+            "mean_angle": 3.1315314230645717,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed1": {
+        "holes": 60,
+        "points": 300,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.5356358197157793,
+            "sse": 1928.834703067714,
+            "peak": 18.413928506416983,
+            "over": 3,
+            "median": 1.2272219667844873,
+            "p95": 8.341476510563064,
+            "p99": 14.795586448819128,
+            "rim_wins": 39,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 2.264269496720096,
+            "tangent": 1.1412855280115644,
+            "triangles": 1320,
+            "mean_angle": 5.099809009486434,
+            "flips": 2,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.212604132366482,
+            "sse": 1468.6851139695696,
+            "peak": 15.843160973476408,
+            "over": 3,
+            "median": 0.9018352429685457,
+            "p95": 8.370570203588983,
+            "p99": 12.897459707054113,
+            "rim_wins": 33,
+            "rim_losses": 27,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 1.982937010591528,
+            "tangent": 0.9816200174158869,
+            "triangles": 1320,
+            "mean_angle": 4.406113188750244,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.1510712079996828,
+            "sse": 1388.1322025655645,
+            "peak": 15.616600758102377,
+            "over": 2,
+            "median": 0.9195970265546085,
+            "p95": 7.802805702605285,
+            "p99": 11.506793041158108,
+            "normal": 1.9268550486155165,
+            "tangent": 0.9562096859528821,
+            "triangles": 1320,
+            "mean_angle": 4.39342327024013,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed2": {
+        "holes": 60,
+        "points": 480,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.3424726304251253,
+            "sse": 2633.8454516595866,
+            "peak": 17.873782646892472,
+            "over": 4,
+            "median": 1.2186774711490602,
+            "p95": 9.616525722269216,
+            "p99": 15.328340668975384,
+            "rim_wins": 46,
+            "rim_losses": 14,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 1.7435767607119088,
+            "tangent": 1.564326725398557,
+            "triangles": 1680,
+            "mean_angle": 5.1895426208534285,
+            "flips": 6,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.5435278103306747,
+            "sse": 3105.3761865242673,
+            "peak": 18.41765785424875,
+            "over": 3,
+            "median": 0.9124234585407518,
+            "p95": 6.624265163589819,
+            "p99": 17.78129434478236,
+            "rim_wins": 32,
+            "rim_losses": 28,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 1.5954364418241433,
+            "tangent": 1.980938232763726,
+            "triangles": 1680,
+            "mean_angle": 4.786503848466471,
+            "flips": 6,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.476193669961296,
+            "sse": 2943.1368437550686,
+            "peak": 20.000467306182532,
+            "over": 3,
+            "median": 0.9509175672889632,
+            "p95": 6.5709503729871805,
+            "p99": 15.988735744816736,
+            "normal": 1.6785941970608462,
+            "tangent": 1.8204001243545458,
+            "triangles": 1680,
+            "mean_angle": 4.5725012113333605,
+            "flips": 6,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed3": {
+        "holes": 60,
+        "points": 540,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.3052929458213134,
+            "sse": 5899.479187155913,
+            "peak": 19.994486806868935,
+            "over": 3,
+            "median": 1.330490402321928,
+            "p95": 8.852307400668408,
+            "p99": 19.81966980532313,
+            "rim_wins": 40,
+            "rim_losses": 20,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0,
+            "normal": 2.248970440392986,
+            "tangent": 2.422208375828701,
+            "triangles": 2160,
+            "mean_angle": 6.281051806636022,
+            "flips": 19,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.8601822297658344,
+            "sse": 4417.54688923286,
+            "peak": 21.937943071287552,
+            "over": 4,
+            "median": 1.0775062396527861,
+            "p95": 9.611369938785806,
+            "p99": 19.080525174681718,
+            "rim_wins": 33,
+            "rim_losses": 27,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 1.9595566493218781,
+            "tangent": 2.0834538933143376,
+            "triangles": 2160,
+            "mean_angle": 5.443859590830884,
+            "flips": 14,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.0079701330740467,
+            "sse": 4885.857533591369,
+            "peak": 21.86588490571792,
+            "over": 4,
+            "median": 1.061377626714073,
+            "p95": 9.552552035324972,
+            "p99": 19.015065023076705,
+            "normal": 2.048711193001307,
+            "tangent": 2.2024229314862893,
+            "triangles": 2160,
+            "mean_angle": 5.506630119888634,
+            "flips": 11,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed4": {
+        "holes": 60,
+        "points": 780,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.176277353083949,
+            "sse": 7869.2155024969015,
+            "peak": 21.72772654545363,
+            "over": 4,
+            "median": 1.3988395172823096,
+            "p95": 14.11005575846386,
+            "p99": 19.670224956713806,
+            "rim_wins": 43,
+            "rim_losses": 17,
+            "ties": 0,
+            "new_over_voxel": 2,
+            "fixed_over_voxel": 0,
+            "normal": 2.5275129859083663,
+            "tangent": 1.9236465189266325,
+            "triangles": 2520,
+            "mean_angle": 7.485289838355706,
+            "flips": 33,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.902547198079783,
+            "sse": 6571.328584923023,
+            "peak": 22.765107407098377,
+            "over": 5,
+            "median": 1.0769911287307132,
+            "p95": 12.078422902198243,
+            "p99": 19.060651955861584,
+            "rim_wins": 28,
+            "rim_losses": 32,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0,
+            "normal": 2.2028826791787157,
+            "tangent": 1.8899968621284011,
+            "triangles": 2520,
+            "mean_angle": 6.4236197675214886,
+            "flips": 26,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.8923340761314464,
+            "sse": 6525.165198201894,
+            "peak": 21.308101393393315,
+            "over": 6,
+            "median": 1.0135267234450254,
+            "p95": 12.260906871140921,
+            "p99": 18.827009052930343,
+            "normal": 2.166205570197048,
+            "tangent": 1.916546330146607,
+            "triangles": 2520,
+            "mean_angle": 6.311953732419712,
+            "flips": 23,
+            "degenerate": 0
+          }
+        }
+      },
+      "mixed5": {
+        "holes": 60,
+        "points": 960,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.9432872251997964,
+            "sse": 14927.533574806954,
+            "peak": 28.23625301568854,
+            "over": 7,
+            "median": 1.4176696426455415,
+            "p95": 14.453257282074132,
+            "p99": 23.632778453754558,
+            "rim_wins": 45,
+            "rim_losses": 15,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.7210052058692815,
+            "tangent": 2.8540576045441295,
+            "triangles": 3060,
+            "mean_angle": 8.16599202934504,
+            "flips": 52,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.457998298883067,
+            "sse": 11479.44214567506,
+            "peak": 29.0148665515001,
+            "over": 5,
+            "median": 1.1705146044841095,
+            "p95": 14.051697718290747,
+            "p99": 24.466500418045005,
+            "rim_wins": 39,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 2.4847605154213666,
+            "tangent": 2.4049360523891545,
+            "triangles": 3060,
+            "mean_angle": 7.376086247602487,
+            "flips": 42,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.392825620987063,
+            "sse": 11050.8150666492,
+            "peak": 23.57421446784916,
+            "over": 5,
+            "median": 1.1710228885077256,
+            "p95": 12.629218642358,
+            "p99": 23.31965849772809,
+            "normal": 2.38605965063864,
+            "tangent": 2.412049965904617,
+            "triangles": 3060,
+            "mean_angle": 6.919841729722541,
+            "flips": 38,
+            "degenerate": 0
+          }
+        }
+      }
+    },
+    "primary": "biharmonic",
+    "mixed": {
+      "holes": 360,
+      "points": 3120,
+      "scores": {
+        "biharmonic": {
+          "rmse": 3.2771903529847273,
+          "sse": 33508.727022252024,
+          "peak": 28.23625301568854,
+          "over": 22,
+          "median": 1.2488333876896558,
+          "p95": 10.131877334749907,
+          "p99": 19.819669805323137,
+          "rim_wins": 252,
+          "rim_losses": 108,
+          "ties": 0,
+          "new_over_voxel": 3,
+          "fixed_over_voxel": 4,
+          "normal": 2.4005538282357843,
+          "tangent": 2.2309903467829444,
+          "triangles": 11100,
+          "mean_angle": 6.6910609096795,
+          "flips": 112,
+          "degenerate": 0
+        },
+        "kernel": {
+          "rmse": 2.9537444188610547,
+          "sse": 27220.771006892828,
+          "peak": 29.0148665515001,
+          "over": 20,
+          "median": 1.0158293336966848,
+          "p95": 9.58015339651608,
+          "p99": 21.167262331358987,
+          "rim_wins": 197,
+          "rim_losses": 163,
+          "ties": 0,
+          "new_over_voxel": 4,
+          "fixed_over_voxel": 3,
+          "normal": 2.1415846483534446,
+          "tangent": 2.034261852832541,
+          "triangles": 11100,
+          "mean_angle": 5.90328106379123,
+          "flips": 88,
+          "degenerate": 0
+        },
+        "rim": {
+          "rmse": 2.9431520413303467,
+          "sse": 27025.889087767402,
+          "peak": 23.57421446784916,
+          "over": 21,
+          "median": 0.9771940904875049,
+          "p95": 9.50687972458276,
+          "p99": 20.914903182477396,
+          "normal": 2.1165524014337502,
+          "tangent": 2.045079428866276,
+          "triangles": 11100,
+          "mean_angle": 5.728255155105259,
+          "flips": 78,
+          "degenerate": 0
+        }
+      }
+    },
+    "charts": {
+      "PHerc0125-x04766-y04636-z07822": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.1772495492126005,
+            "sse": 6067.731967419484,
+            "peak": 29.897860869209275,
+            "over": 3,
+            "median": 1.1733245133709662,
+            "p95": 6.994740667739569,
+            "p99": 15.961262804524656,
+            "rim_wins": 69,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 2.06196872173152,
+            "tangent": 0.6990712339578521,
+            "triangles": 3925,
+            "mean_angle": 4.747106481940377,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.0783829266623246,
+            "sse": 5529.184754997055,
+            "peak": 29.60228799783582,
+            "over": 3,
+            "median": 0.9925146089718487,
+            "p95": 6.8961384204558565,
+            "p99": 16.31410860073727,
+            "rim_wins": 60,
+            "rim_losses": 30,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 1.9643764760777727,
+            "tangent": 0.6788966416721488,
+            "triangles": 3925,
+            "mean_angle": 4.399791173222485,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 1.813946400788653,
+            "sse": 4211.713977515658,
+            "peak": 28.387019683424384,
+            "over": 3,
+            "median": 0.9600859626299998,
+            "p95": 6.620275408660095,
+            "p99": 12.415850213156912,
+            "normal": 1.724593715833471,
+            "tangent": 0.5622971280753705,
+            "triangles": 3925,
+            "mean_angle": 4.050305758175733,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0125-x04767-y05133-z11323": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 5.546404880892268,
+            "sse": 39376.137091565535,
+            "peak": 30.287206469018642,
+            "over": 17,
+            "median": 1.4017849066047,
+            "p95": 21.590317741010445,
+            "p99": 28.46185789555485,
+            "rim_wins": 51,
+            "rim_losses": 38,
+            "ties": 1,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 3.374485564283155,
+            "tangent": 4.4017558177652445,
+            "triangles": 3925,
+            "mean_angle": 11.027731585937923,
+            "flips": 125,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 5.161676852608879,
+            "sse": 34102.922151370636,
+            "peak": 29.204066859052833,
+            "over": 15,
+            "median": 1.152041807223866,
+            "p95": 21.5478233060847,
+            "p99": 27.973606242199235,
+            "rim_wins": 50,
+            "rim_losses": 40,
+            "ties": 0,
+            "new_over_voxel": 2,
+            "fixed_over_voxel": 0,
+            "normal": 3.151669940502951,
+            "tangent": 4.08777256178575,
+            "triangles": 3925,
+            "mean_angle": 10.695760525740344,
+            "flips": 116,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 5.143554952344286,
+            "sse": 33863.881661165346,
+            "peak": 30.885282719453226,
+            "over": 17,
+            "median": 1.0767374947093016,
+            "p95": 21.764922253098103,
+            "p99": 26.3065237591977,
+            "normal": 3.092204819989356,
+            "tangent": 4.110283067991792,
+            "triangles": 3925,
+            "mean_angle": 10.110024630824153,
+            "flips": 99,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0175A-x02162-y05463-z05945": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.760165168996082,
+            "sse": 9751.695052978139,
+            "peak": 18.79557978963175,
+            "over": 6,
+            "median": 1.5270671882326947,
+            "p95": 12.59618468761284,
+            "p99": 18.561986212837972,
+            "rim_wins": 64,
+            "rim_losses": 26,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 2.139304250429722,
+            "tangent": 1.7441012253400023,
+            "triangles": 3925,
+            "mean_angle": 6.614232416061615,
+            "flips": 26,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.701137771276998,
+            "sse": 9339.065932056663,
+            "peak": 21.30577141005083,
+            "over": 6,
+            "median": 1.2127618414014536,
+            "p95": 12.80740699876113,
+            "p99": 18.700685670979396,
+            "rim_wins": 59,
+            "rim_losses": 31,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 1.9960914550202566,
+            "tangent": 1.819825311015973,
+            "triangles": 3925,
+            "mean_angle": 6.134949465151324,
+            "flips": 29,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.5228480491650838,
+            "sse": 8146.895717345368,
+            "peak": 23.57421446784916,
+            "over": 6,
+            "median": 1.0956389751824704,
+            "p95": 12.566903557986858,
+            "p99": 20.913748759205216,
+            "normal": 1.8915860208167319,
+            "tangent": 1.6693305859016634,
+            "triangles": 3925,
+            "mean_angle": 5.807572729341438,
+            "flips": 27,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0175A-x02194-y04795-z05254": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.674074735820559,
+            "sse": 27964.127534126113,
+            "peak": 28.703988690682475,
+            "over": 15,
+            "median": 1.3518891715715589,
+            "p95": 19.631685572775567,
+            "p99": 27.16413563396534,
+            "rim_wins": 69,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.6364795061730404,
+            "tangent": 3.8595272313543254,
+            "triangles": 3925,
+            "mean_angle": 9.805006888077086,
+            "flips": 97,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.655358045133984,
+            "sse": 17102.90232080095,
+            "peak": 20.941703732957272,
+            "over": 13,
+            "median": 1.2120380839024452,
+            "p95": 16.66205647371283,
+            "p99": 20.27859377010658,
+            "rim_wins": 55,
+            "rim_losses": 35,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 2.3289163993881483,
+            "tangent": 2.8174085331713403,
+            "triangles": 3925,
+            "mean_angle": 8.372033797916194,
+            "flips": 67,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.550525000633248,
+            "sse": 16135.97155855581,
+            "peak": 21.63077498817102,
+            "over": 13,
+            "median": 1.152005726619994,
+            "p95": 15.140579377329251,
+            "p99": 18.614995136766524,
+            "normal": 2.161156575926815,
+            "tangent": 2.8170250326275075,
+            "triangles": 3925,
+            "mean_angle": 7.762469859703744,
+            "flips": 64,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0826-x03934-y04200-z07293": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.951656035653968,
+            "sse": 31384.188794148307,
+            "peak": 39.6417708767683,
+            "over": 12,
+            "median": 1.6493228432677625,
+            "p95": 16.220530760890938,
+            "p99": 33.405540531723034,
+            "rim_wins": 62,
+            "rim_losses": 28,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 1,
+            "normal": 3.6210182791352716,
+            "tangent": 3.377443429222257,
+            "triangles": 3925,
+            "mean_angle": 9.551007389793146,
+            "flips": 67,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 4.197115841338538,
+            "sse": 22548.20017358707,
+            "peak": 29.214243288531595,
+            "over": 13,
+            "median": 1.541856792771168,
+            "p95": 16.277880280944835,
+            "p99": 28.919874050032632,
+            "rim_wins": 62,
+            "rim_losses": 28,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 2,
+            "normal": 3.1851574145709267,
+            "tangent": 2.7332313531822994,
+            "triangles": 3925,
+            "mean_angle": 8.639370639951704,
+            "flips": 41,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 4.0127415020356825,
+            "sse": 20610.680783564272,
+            "peak": 34.09497342547578,
+            "over": 12,
+            "median": 1.4444207938261204,
+            "p95": 15.09232245383259,
+            "p99": 30.090138185833815,
+            "normal": 3.073129403074197,
+            "tangent": 2.5803042522385637,
+            "triangles": 3925,
+            "mean_angle": 7.911099526155284,
+            "flips": 41,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0826-x03941-y04349-z06175": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.0251264937694473,
+            "sse": 11713.779588231462,
+            "peak": 20.86506558694279,
+            "over": 10,
+            "median": 1.3011420559113094,
+            "p95": 13.231876394175424,
+            "p99": 20.481198059338,
+            "rim_wins": 72,
+            "rim_losses": 18,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 2.2101707586638666,
+            "tangent": 2.065559372386332,
+            "triangles": 3925,
+            "mean_angle": 7.018961710734252,
+            "flips": 47,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.835741730656037,
+            "sse": 10293.031888619644,
+            "peak": 29.0148665515001,
+            "over": 7,
+            "median": 0.9398272508567869,
+            "p95": 12.217350948984173,
+            "p99": 26.472296468062726,
+            "rim_wins": 56,
+            "rim_losses": 34,
+            "ties": 0,
+            "new_over_voxel": 2,
+            "fixed_over_voxel": 0,
+            "normal": 2.0050081679522216,
+            "tangent": 2.0053362335102243,
+            "triangles": 3925,
+            "mean_angle": 6.018685427558781,
+            "flips": 46,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.739298580992153,
+            "sse": 9604.808596256797,
+            "peak": 23.07424109114502,
+            "over": 9,
+            "median": 0.9227365557179341,
+            "p95": 11.988418950192644,
+            "p99": 20.909247255544,
+            "normal": 1.9015679662998228,
+            "tangent": 1.971749473276962,
+            "triangles": 3925,
+            "mean_angle": 5.773008772575956,
+            "flips": 40,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0846B-x02965-y04367-z05472": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.853833160507738,
+            "sse": 19010.598437157198,
+            "peak": 26.623059411862382,
+            "over": 5,
+            "median": 1.5052005789821998,
+            "p95": 9.459571042545175,
+            "p99": 23.588944496730978,
+            "rim_wins": 69,
+            "rim_losses": 21,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 2.76118712925097,
+            "tangent": 2.6884708788245866,
+            "triangles": 3925,
+            "mean_angle": 8.435563427459321,
+            "flips": 71,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.6471196343637926,
+            "sse": 17025.89648302321,
+            "peak": 26.543713905306735,
+            "over": 6,
+            "median": 1.218151216196871,
+            "p95": 13.753646131530354,
+            "p99": 25.90057621478758,
+            "rim_wins": 50,
+            "rim_losses": 40,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.4407427416962313,
+            "tangent": 2.7100288736873352,
+            "triangles": 3925,
+            "mean_angle": 7.4498160001923655,
+            "flips": 53,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.4367541635901766,
+            "sse": 15118.43735162165,
+            "peak": 25.32174060052522,
+            "over": 4,
+            "median": 1.0786946840757765,
+            "p95": 8.816756286582336,
+            "p99": 21.61065228035028,
+            "normal": 2.375824818596163,
+            "tangent": 2.483291286236257,
+            "triangles": 3925,
+            "mean_angle": 7.069676981959254,
+            "flips": 51,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc0846B-x02973-y03804-z04305": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.002505955046437,
+            "sse": 5132.8385279954455,
+            "peak": 14.748851006288197,
+            "over": 2,
+            "median": 1.3973085003677308,
+            "p95": 6.159727206901574,
+            "p99": 10.706127433910394,
+            "rim_wins": 64,
+            "rim_losses": 26,
+            "ties": 0,
+            "new_over_voxel": 1,
+            "fixed_over_voxel": 0,
+            "normal": 1.9399088593977754,
+            "tangent": 0.4967733056701661,
+            "triangles": 3925,
+            "mean_angle": 4.845755084594392,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 1.9023806372238168,
+            "sse": 4632.386673771642,
+            "peak": 15.937712917645563,
+            "over": 3,
+            "median": 1.1039373981649372,
+            "p95": 6.879468528812226,
+            "p99": 11.47809725691563,
+            "rim_wins": 53,
+            "rim_losses": 37,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 1.838450120533907,
+            "tangent": 0.48903296738865965,
+            "triangles": 3925,
+            "mean_angle": 4.497664848160095,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 1.7818103036034842,
+            "sse": 4063.8053862752527,
+            "peak": 13.626643991900643,
+            "over": 3,
+            "median": 1.133891688402545,
+            "p95": 5.856879260805804,
+            "p99": 10.686301622512534,
+            "normal": 1.7223528822942409,
+            "tangent": 0.45645208607285653,
+            "triangles": 3925,
+            "mean_angle": 4.3447032476972325,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1203-x03573-y04136-z06817": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 2.4521212223241085,
+            "sse": 7696.510065884518,
+            "peak": 25.103433252177904,
+            "over": 6,
+            "median": 1.626691403862793,
+            "p95": 9.55776675720545,
+            "p99": 22.12304959009512,
+            "rim_wins": 64,
+            "rim_losses": 26,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 4,
+            "normal": 2.268284647371922,
+            "tangent": 0.9315488433083452,
+            "triangles": 3925,
+            "mean_angle": 5.556863900428643,
+            "flips": 2,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 2.316406836446999,
+            "sse": 6868.148008881144,
+            "peak": 20.752614866300647,
+            "over": 4,
+            "median": 1.606618073157882,
+            "p95": 8.518530252260238,
+            "p99": 20.595596860142837,
+            "rim_wins": 58,
+            "rim_losses": 32,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.1963091464343467,
+            "tangent": 0.7361839207882934,
+            "triangles": 3925,
+            "mean_angle": 5.3982459206771765,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 2.171538602178733,
+            "sse": 6035.942272963027,
+            "peak": 23.540598534935587,
+            "over": 2,
+            "median": 1.5035646514627192,
+            "p95": 6.578161719782379,
+            "p99": 21.083264631478233,
+            "normal": 2.0470462993897995,
+            "tangent": 0.7246939691393125,
+            "triangles": 3925,
+            "mean_angle": 5.06964472261764,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1203-x03584-y03943-z06926": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 1.3817589897320304,
+            "sse": 2443.85011930276,
+            "peak": 5.008227126228783,
+            "over": 0,
+            "median": 1.1155009639690816,
+            "p95": 4.516771342483764,
+            "p99": 4.8643347907529435,
+            "rim_wins": 71,
+            "rim_losses": 19,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 1.3640640141322418,
+            "tangent": 0.2204252051257218,
+            "triangles": 3925,
+            "mean_angle": 3.9400109074557137,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 0.9764210843582667,
+            "sse": 1220.3496114935979,
+            "peak": 5.166560056412251,
+            "over": 0,
+            "median": 0.8125695239997637,
+            "p95": 3.668895697046681,
+            "p99": 4.563974602375293,
+            "rim_wins": 43,
+            "rim_losses": 47,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 0,
+            "normal": 0.9514630448336009,
+            "tangent": 0.21935407061494536,
+            "triangles": 3925,
+            "mean_angle": 2.8556546936053215,
+            "flips": 0,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 0.9534168256306742,
+            "sse": 1163.5246635464596,
+            "peak": 5.206877596957424,
+            "over": 0,
+            "median": 0.8123436368299759,
+            "p95": 3.5184739374529848,
+            "p99": 4.543021929123267,
+            "normal": 0.9326546353052866,
+            "tangent": 0.19788626692935093,
+            "triangles": 3925,
+            "mean_angle": 2.803749689973308,
+            "flips": 0,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1218-x04194-y04908-z12088": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 3.5966239355847898,
+            "sse": 16557.70077954742,
+            "peak": 24.591951634551442,
+            "over": 9,
+            "median": 1.3889938748634991,
+            "p95": 17.837293481133397,
+            "p99": 20.50020793791401,
+            "rim_wins": 67,
+            "rim_losses": 23,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 2.4995234024782174,
+            "tangent": 2.586133502834905,
+            "triangles": 3925,
+            "mean_angle": 8.620823063758278,
+            "flips": 63,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 3.343243322810565,
+            "sse": 14306.913171862308,
+            "peak": 23.997641216906604,
+            "over": 9,
+            "median": 0.996815388580897,
+            "p95": 16.35369252978909,
+            "p99": 23.787873729531242,
+            "rim_wins": 50,
+            "rim_losses": 40,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 1,
+            "normal": 2.2037639000731173,
+            "tangent": 2.5141003536557474,
+            "triangles": 3925,
+            "mean_angle": 7.300744985341562,
+            "flips": 58,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.2135949311347116,
+            "sse": 13218.806248210833,
+            "peak": 24.88856693930373,
+            "over": 8,
+            "median": 0.9861994979605986,
+            "p95": 16.163763858840703,
+            "p99": 21.026161150439943,
+            "normal": 2.1400038631713465,
+            "tangent": 2.397410237532664,
+            "triangles": 3925,
+            "mean_angle": 7.093843197542425,
+            "flips": 52,
+            "degenerate": 0
+          }
+        }
+      },
+      "PHerc1218-x04201-y03063-z08523": {
+        "holes": 90,
+        "points": 1280,
+        "scores": {
+          "biharmonic": {
+            "rmse": 4.367754102304419,
+            "sse": 24418.913149692256,
+            "peak": 29.01484440618496,
+            "over": 11,
+            "median": 1.264258610048738,
+            "p95": 15.040328377012735,
+            "p99": 28.07082655333248,
+            "rim_wins": 56,
+            "rim_losses": 34,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 2,
+            "normal": 2.8988474685343193,
+            "tangent": 3.2671025775707196,
+            "triangles": 3925,
+            "mean_angle": 8.984197010013332,
+            "flips": 82,
+            "degenerate": 0
+          },
+          "kernel": {
+            "rmse": 4.050769799853199,
+            "sse": 21003.182043395485,
+            "peak": 27.854589986180326,
+            "over": 12,
+            "median": 1.2085325174841928,
+            "p95": 14.98990497344515,
+            "p99": 23.28675022427988,
+            "rim_wins": 55,
+            "rim_losses": 35,
+            "ties": 0,
+            "new_over_voxel": 0,
+            "fixed_over_voxel": 3,
+            "normal": 2.7482723754091354,
+            "tangent": 2.9758586864913044,
+            "triangles": 3925,
+            "mean_angle": 8.477126939784483,
+            "flips": 72,
+            "degenerate": 0
+          },
+          "rim": {
+            "rmse": 3.999450840884101,
+            "sse": 20474.376996670133,
+            "peak": 24.220359558329115,
+            "over": 9,
+            "median": 1.0895396836067466,
+            "p95": 16.122144132117594,
+            "p99": 23.695707582151485,
+            "normal": 2.693480639893038,
+            "tangent": 2.956479168059523,
+            "triangles": 3925,
+            "mean_angle": 8.21481928202424,
+            "flips": 68,
+            "degenerate": 0
+          }
+        }
+      }
+    },
+    "decisions": {
+      "biharmonic": {
+        "macro": [
+          3.5361166883551403,
+          3.069030021664751
+        ],
+        "families_won": 6,
+        "tests": {
+          "five_percent": true,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "study": true
+        },
+        "passed": true,
+        "percent_reduction": 12.965835849361241,
+        "paired_papyrus_percentile95_pct": [
+          9.567253525973596,
+          16.961729145917047
+        ],
+        "delete_one_papyrus_pct": [
+          11.475183059116523,
+          14.320671552680587
+        ],
+        "mixed": true
+      },
+      "kernel": {
+        "macro": [
+          3.1883760808586152,
+          3.069030021664751
+        ],
+        "families_won": 6,
+        "tests": {
+          "five_percent": false,
+          "macro": true,
+          "paired": true,
+          "papyri": true,
+          "tail": true,
+          "study": true
+        },
+        "passed": false,
+        "percent_reduction": 3.5145843602932048,
+        "paired_papyrus_percentile95_pct": [
+          2.5561548762797703,
+          4.906268851814555
+        ],
+        "delete_one_papyrus_pct": [
+          3.15824698758298,
+          4.00777668194312
+        ],
+        "mixed": false
+      }
+    }
+  }
+}
